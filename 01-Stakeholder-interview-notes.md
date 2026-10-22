@@ -1,4 +1,4 @@
-**Step:** [1. Empathize](Step-1-Empathize) · **Status:** `Not started` · **Owner:** _name_ · **Last updated:** _date_
+**Step:** [1. Empathize](Step-1-Empathize) · **Status:** `In progress` · **Owner:** iman244 · **Last updated:** 2026-10-22
 
 > **Goal:** Learn business goals, constraints, success criteria and what the team already knows or assumes.
 
@@ -6,10 +6,11 @@
 
 Check each input is done and linked before you start.
 
-- [ ] **[#41 Benchmark report](41-Benchmark-report)**
+- [x] **[#41 Benchmark report](41-Benchmark-report)**
   - **Why it's needed:** The next round of stakeholder talks needs proof of what the last cycle achieved.
   - **How it's used:** Shows stakeholders the impact and ROI for the next cycle.
   - **Reference:** [Calculating ROI for Design Projects](https://www.nngroup.com/articles/calculating-roi-design-projects/) (NN/g states this)
+  - **This cycle:** Not applicable. This is the first cycle, so there is no benchmark yet.
 
 ## Template
 
@@ -23,31 +24,51 @@ NN/g template: **Partial**
 
 | Name | Role | Date | Notes link |
 |---|---|---|---|
-|   |   |   |   |
+| iman244 | Product owner; uses aoe4world every day | 2026-10-22 | Claude Code session, 2026-10-22 (notes below) |
 
 ### Questions asked
 
-_To fill in._
+| Question | Answer (summary) |
+|---|---|
+| What do you want first? | Better charts. Start with the basic pages needed, then move on to deeper analysis of a player's games. |
+| What is the product idea? | Players build their own charts and dashboards, and help others see the data the same way. |
+| "See others the same way": share, or reuse on other players? | Both. |
+| What is a dashboard for? | Not only players. The objects are **players, civilizations, maps and games**. A dashboard can show one item or a group of them. Start with a **single game**. Anyone can open a dashboard someone else built and explore any game with it. |
+| What would you want to see to understand a lost match? | Wrong question. The app does not answer questions for players. It is a **platform**: it gives people the tools to build the dashboards they want, so they see a game through their own lens or explore its data. |
 
 ### Business goals heard
 
-_To fill in._
+- Build a **dashboard builder** for Age of Empires IV data, not a fixed set of analysis pages.
+- Give builders different charts and other ways to show data simply, so they can see a game through their own lens.
+- Let anyone browse dashboards others have built and open any game with them.
+- Version 1: dashboards for a **single game**. Later: players, civilizations, maps, groups of games, and player game analysis.
 
 ### Constraints (budget, time, tech, legal)
 
-_To fill in._
+- **Data source:** the [aoe4world public API v0](https://aoe4world.com/api): player profile, player games, one game, last game, search, autocomplete.
+- **Rich single-game data is not in the public API.** The per-game summary (resources every 20 s, score over time, build order with timestamps, age-ups and landmarks, APM, kills and losses, totals gathered and spent, win reason) comes from aoe4world's game summary endpoint. A server request to it on 2026-10-22 got HTTP 429: *"This endpoint has dynamic content and is not suitable for bots, contact devs."* We need permission from the aoe4world developers, or the data has to load in the user's browser.
+- **Tech:** Next.js 16, React 19, TypeScript, Tailwind CSS 4 ([repo](https://github.com/iman244/aoe4analysis), public).
+- **Team and budget:** iman244 with Claude. No budget or deadline stated.
 
 ### How stakeholders define success
 
-_To fill in._
+_Not asked yet._
 
 ### What is already known
 
-_To fill in._
+- The player profile includes, per mode: rating history over time, civilization win rate and pick rate, and previous seasons (checked on player 4635035, 2026-10-22).
+- The game list gives map, duration, server, patch, average rating and MMR, and per player: civilization, result, rating and MMR before and after.
+- The game summary has enough data for a full single-game dashboard (sample game 256853280, Himeyama, rm_3v3, shared by iman244).
 
 ### Assumptions and open questions
 
-_To fill in._
+- **Corrected:** Claude assumed single-game data was thin. Wrong: the game summary is rich.
+- **Corrected:** Claude framed questions around one player's needs. Wrong: the product is a tool for building dashboards, not a set of answers.
+- **Assumption (Claude):** saving and sharing dashboards needs user accounts and a database.
+- **Open:** How do we get permission to use the game summary data?
+- **Open:** Who builds dashboards and who only browses them? Are they the same people?
+- **Open:** What does success look like?
+- **Open:** Does the app need Persian / right-to-left support?
 
 ## Feeds into
 

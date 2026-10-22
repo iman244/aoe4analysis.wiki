@@ -4,7 +4,7 @@ Update this table whenever an output changes status. Status values: `Not started
 
 | # | Output | Status | Owner | Due | Notes |
 |---|---|---|---|---|---|
-| 1 | [Stakeholder interview notes](01-Stakeholder-interview-notes) | Not started | | | |
+| 1 | [Stakeholder interview notes](01-Stakeholder-interview-notes) | In progress | iman244 | | Interview with iman244 started 2026-10-22 |
 | 2 | [Business goals and constraints](02-Business-goals-and-constraints) | Not started | | | |
 | 3 | [User interview recordings and notes](03-User-interview-recordings-and-notes) | Not started | | | |
 | 4 | [Field study observations](04-Field-study-observations) | Not started | | | |
