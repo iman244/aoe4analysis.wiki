@@ -78,7 +78,7 @@ _Order confirmed by iman244, 2026-10-22._
 
 | Type | Constraint | Impact |
 |---|---|---|
-| Data access | The game summary endpoint blocks server requests. | Need the aoe4world developers' permission or loading in the browser. Without either, single-game dashboards don't work. |
+| Data access | The game summary endpoint blocks server requests. [aoe4world.com/api](https://aoe4world.com/api) also warns that game summaries are expensive to compute, that bulk scraping "will lead to blocks", and asks people to contact the developers. AoE4World game pages now show a "Click to load summary" check for bots (found in [#7](07-Competitive-analysis)). | Need the aoe4world developers' permission or loading in the browser. Without either, single-game dashboards don't work. |
 | Data coverage | No positions or map events. | No map-control charts. |
 | Reference data | aoe4world/data covers only the current patch and has no license file. | Older games can be slightly off. Credit aoe4world. |
 | Language | English only. | No translation or right-to-left work. |
