@@ -38,6 +38,7 @@ NN/g template: **Partial**
 | Have you used a chart or dashboard tool you liked or hated? | No. (So #7 Competitive analysis should look at dashboard builders as well as game-stats sites.) |
 | What would make the app a success a few months after launch? | People using it. |
 | When you picture someone using the app, what are they doing? | Building a dashboard to share their way of thinking about a game. |
+| Who already shares their way of thinking about games? | Beasty (AoE4 pro and content creator); iman244; iman244's friends, who talk over each game afterwards: what went wrong and what they missed. |
 
 ### Business goals heard
 
@@ -70,7 +71,8 @@ NN/g template: **Partial**
 - **Corrected:** Claude framed questions around one player's needs. Wrong: the product is a tool for building dashboards, not a set of answers.
 - **Assumption (Claude):** saving and sharing dashboards needs user accounts and a database.
 - **Open:** How do we get permission to use the game summary data?
-- **Partly answered:** The main user is the **builder**, who shares their way of thinking. Browsers are the audience. Still open: who these builders are in the AoE4 community.
+- **Partly answered:** The main user is the **builder**, who shares their way of thinking. Browsers are the audience. Two builder groups named so far: **content creators and pros** like Beasty, who analyze games for an audience, and **friend groups** who review each game afterwards. These are persona candidates for [#9](09-Personas).
+- **Research lead:** watch iman244's group talk over a game for [#4 Field study observations](04-Field-study-observations).
 - **Open:** What does "people using it" mean in measurable terms?
 - **Open:** Does the app need Persian / right-to-left support?
 
