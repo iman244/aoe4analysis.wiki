@@ -6,7 +6,7 @@ Update this table whenever an output changes status. Status values: `Not started
 |---|---|---|---|---|---|
 | 1 | [Stakeholder interview notes](01-Stakeholder-interview-notes) | Done | iman244 | | Interview with iman244, 2026-10-22 |
 | 2 | [Business goals and constraints](02-Business-goals-and-constraints) | Done | iman244 | | Goal order confirmed 2026-10-22 |
-| 3 | [User interview recordings and notes](03-User-interview-recordings-and-notes) | Not started | | | |
+| 3 | [User interview recordings and notes](03-User-interview-recordings-and-notes) | In progress | iman244 | | Google Form plus follow-up chats; questions waiting for approval |
 | 4 | [Field study observations](04-Field-study-observations) | Not started | | | |
 | 5 | [Diary study entries](05-Diary-study-entries) | Not started | | | |
 | 6 | [Analytics and support-ticket review](06-Analytics-and-support-ticket-review) | Skipped (no product yet, so no analytics or support tickets; revisit in the next cycle) | | | |
