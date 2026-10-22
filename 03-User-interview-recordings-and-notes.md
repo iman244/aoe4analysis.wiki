@@ -49,7 +49,7 @@ NN/g template: **Yes**
 
 **Section 2: Looking back at your games**
 
-4. After a game, how often do you look back at what happened? _(scale 1–5, from "never" to "after every game")_
+4. After a game, how often do you look back at what happened? _(one choice: after every game / after most games / sometimes / rarely / never. "Never" skips to Section 3. This is a multiple choice question because a scale can't skip sections in Google Forms.)_
 5. Think of the last game you looked back at. What did you want to find out? _(paragraph)_
 6. Where did you look? _(checkboxes: in-game stats screen / aoe4world / the replay / a video or stream / talking it over with friends / other)_
 7. What happened next? Did you talk about it with anyone, and how? _(paragraph)_
