@@ -1,4 +1,4 @@
-**Step:** [1. Empathize](Step-1-Empathize) · **Status:** `Not started` · **Owner:** _name_ · **Last updated:** _date_
+**Step:** [1. Empathize](Step-1-Empathize) · **Status:** `In progress` · **Owner:** iman244 (research by Claude) · **Last updated:** 2026-10-22
 
 > **Goal:** Learn expected conventions, competitor strengths and weaknesses, and gaps to exploit.
 
@@ -6,7 +6,7 @@
 
 Check each input is done and linked before you start.
 
-- [ ] **[#2 Business goals and constraints](02-Business-goals-and-constraints)**
+- [x] **[#2 Business goals and constraints](02-Business-goals-and-constraints)**
   - **Why it's needed:** Competitive analysis needs a scope: which market, which competitors, which tasks.
   - **How it's used:** Business goals decide which competitors and features to compare.
   - **Reference:** [Competitive Usability Evaluations](https://www.nngroup.com/articles/competitive-usability-evaluations/)

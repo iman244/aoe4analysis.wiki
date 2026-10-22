@@ -10,7 +10,7 @@ Update this table whenever an output changes status. Status values: `Not started
 | 4 | [Field study observations](04-Field-study-observations) | Not started | | | |
 | 5 | [Diary study entries](05-Diary-study-entries) | Not started | | | |
 | 6 | [Analytics and support-ticket review](06-Analytics-and-support-ticket-review) | Not started | | | |
-| 7 | [Competitive analysis](07-Competitive-analysis) | Not started | | | |
+| 7 | [Competitive analysis](07-Competitive-analysis) | In progress | iman244 | | Desk research: game-stats sites and dashboard builders |
 
 ## 2. Define
 
