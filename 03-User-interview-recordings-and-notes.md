@@ -34,7 +34,8 @@ NN/g template: **Yes**
   - Do they make, show or share stats and charts with others?
   - What data do they reach for first?
 - **Participants:** AoE4 players, starting with iman244's friends. Aim for 5 or more answers per round, and 3–5 follow-up chats.
-- **Schedule:** send the form once the questions are approved. Chats follow as people sign up.
+- **Form:** [How do you look back at your AoE4 games?](https://docs.google.com/forms/d/e/1FAIpQLSdba1arnmcmGjZ2pfCYjE4TOoTlfkYZ1HDLS7r0bEvYoR82rA/viewform). Built by iman244 and checked against this guide on 2026-10-22.
+- **Schedule:** the form is ready to send. Chats follow as people sign up.
 
 ### Interview guide
 
