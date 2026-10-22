@@ -9,8 +9,8 @@ Update this table whenever an output changes status. Status values: `Not started
 | 3 | [User interview recordings and notes](03-User-interview-recordings-and-notes) | Not started | | | |
 | 4 | [Field study observations](04-Field-study-observations) | Not started | | | |
 | 5 | [Diary study entries](05-Diary-study-entries) | Not started | | | |
-| 6 | [Analytics and support-ticket review](06-Analytics-and-support-ticket-review) | Not started | | | |
-| 7 | [Competitive analysis](07-Competitive-analysis) | In review | iman244 | | Desk research done; waiting for iman244's review |
+| 6 | [Analytics and support-ticket review](06-Analytics-and-support-ticket-review) | Skipped (no product yet, so no analytics or support tickets; revisit in the next cycle) | | | |
+| 7 | [Competitive analysis](07-Competitive-analysis) | Done | iman244 | | Reviewed by iman244, 2026-10-22 |
 
 ## 2. Define
 

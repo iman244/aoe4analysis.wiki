@@ -22,4 +22,4 @@ Fill this in before starting Step 1.
 
 | # | Output | Reason |
 |---|---|---|
-| | | |
+| 6 | Analytics and support-ticket review | No product yet, so no analytics or support tickets. Revisit in the next cycle. |
