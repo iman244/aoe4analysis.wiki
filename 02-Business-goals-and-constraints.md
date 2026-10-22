@@ -1,4 +1,4 @@
-**Step:** [1. Empathize](Step-1-Empathize) · **Status:** `In review` · **Owner:** iman244 · **Last updated:** 2026-10-22
+**Step:** [1. Empathize](Step-1-Empathize) · **Status:** `Done` · **Owner:** iman244 · **Last updated:** 2026-10-22
 
 > **Goal:** One agreed record of goals, constraints and open questions (certainties, suppositions, doubts).
 
@@ -64,7 +64,7 @@ NN/g template: **Yes**
 
 ### Business goals, ranked
 
-_Draft order by Claude, waiting for iman244 to confirm._
+_Order confirmed by iman244, 2026-10-22._
 
 | # | Goal | Owner |
 |---|---|---|
@@ -121,11 +121,11 @@ When this output is done, tell the owners of these outputs.
 
 ## Definition of done
 
-- [ ] All inputs above are done and linked
-- [ ] Every section under Content is filled in, with evidence links
-- [ ] Reviewed by at least one other team member
-- [ ] Status set to `Done` here and in the [tracker](Tracker)
-- [ ] Owners of the outputs under "Feeds into" are told
+- [x] All inputs above are done and linked
+- [x] Every section under Content is filled in, with evidence links
+- [x] Reviewed by at least one other team member (iman244, 2026-10-22)
+- [x] Status set to `Done` here and in the [tracker](Tracker)
+- [x] Owners of the outputs under "Feeds into" are told
 
 ## References
 
