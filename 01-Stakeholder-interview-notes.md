@@ -39,6 +39,7 @@ NN/g template: **Partial**
 | What would make the app a success a few months after launch? | People using it. |
 | When you picture someone using the app, what are they doing? | Building a dashboard to share their way of thinking about a game. |
 | Who already shares their way of thinking about games? | Beasty (AoE4 pro and content creator); iman244; iman244's friends, who talk over each game afterwards: what went wrong and what they missed. |
+| Walk me through the last time your group talked a game over. | They only have the in-game stats screen. Whoever knows aoe4world looks the game up there for more graphs. They discuss army composition, trade timing, map control, losing armies in 2v1 fights, timings, and whether upgrades were done before a battle. (Details below.) |
 
 ### Business goals heard
 
@@ -64,6 +65,21 @@ NN/g template: **Partial**
 - The player profile includes, per mode: rating history over time, civilization win rate and pick rate, and previous seasons (checked on player 4635035, 2026-10-22).
 - The game list gives map, duration, server, patch, average rating and MMR, and per player: civilization, result, rating and MMR before and after.
 - The game summary has enough data for a full single-game dashboard (sample game 256853280, Himeyama, rm_3v3, shared by iman244).
+
+### How iman244's group reviews a game today (self-reported, 2026-10-22)
+
+**Tools:** the in-game stats screen after the match. Whoever knows aoe4world searches for the game there to see more graphs.
+
+**Questions they discuss, and whether the game summary data can answer them:**
+
+| Their question | Data in the game summary | Can answer? |
+|---|---|---|
+| Was our army composition right? | `buildOrder` units with production times for every player; `unitprod`, `sqprod` | Yes, for both teams over time |
+| Did going for trade earlier help us or hold us back? | Trade units in `buildOrder`; `goldPerMin`; `scores.economy` over time | Partly: trade income is not shown apart from other gold |
+| Did we control the map well? | No positions or map events | **No** |
+| When we got caught 2v1 and lost our armies, what happened? | Drops in `military` score over time; `destroyed` times; total `sqlost` and `sqkill` | Partly: we can see when an army was lost, not where or against whom |
+| Were our timings good? | Age-ups (`actions.feudalAge`…), landmarks, when military production started | Yes |
+| Did we finish our upgrades before a battle? | Upgrade times in `buildOrder` and `actions`, compared with when the military score drops | Yes, with battles worked out from score drops |
 
 ### Assumptions and open questions
 
