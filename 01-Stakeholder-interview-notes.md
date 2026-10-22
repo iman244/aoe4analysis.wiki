@@ -40,12 +40,14 @@ NN/g template: **Partial**
 | When you picture someone using the app, what are they doing? | Building a dashboard to share their way of thinking about a game. |
 | Who already shares their way of thinking about games? | Beasty (AoE4 pro and content creator); iman244; iman244's friends, who talk over each game afterwards: what went wrong and what they missed. |
 | Walk me through the last time your group talked a game over. | They only have the in-game stats screen. Whoever knows aoe4world looks the game up there for more graphs. They discuss army composition, trade timing, map control, losing armies in 2v1 fights, timings, and whether upgrades were done before a battle. (Details below.) |
+| Where does aoe4world let you down? | No map control. It doesn't let you make the extra charts you think are useful. Example: **army DPS per player over time**, calculated from the units each player had, the upgrades they researched, and aoe4world's free unit and upgrade data. |
 
 ### Business goals heard
 
 - Build a **dashboard builder** for Age of Empires IV data, not a fixed set of analysis pages.
 - Give builders different charts and other ways to show data simply, so they can see a game through their own lens.
 - Let anyone browse dashboards others have built and open any game with them.
+- Builders need **calculated measures**, not only raw data. Example: army DPS over time, worked out by combining the game data with [aoe4world/data](https://github.com/aoe4world/data) (unit and upgrade stats).
 - The key moment is **building to share**: a dashboard is how a person shows how they think about a game. People browsing are the audience for that.
 - Version 1: dashboards for a **single game**. Later: players, civilizations, maps, groups of games, and player game analysis.
 
@@ -53,6 +55,7 @@ NN/g template: **Partial**
 
 - **Data source:** the [aoe4world public API v0](https://aoe4world.com/api): player profile, player games, one game, last game, search, autocomplete.
 - **Rich single-game data is not in the public API.** The per-game summary (resources every 20 s, score over time, build order with timestamps, age-ups and landmarks, APM, kills and losses, totals gathered and spent, win reason) comes from aoe4world's game summary endpoint. A server request to it on 2026-10-22 got HTTP 429: *"This endpoint has dynamic content and is not suitable for bots, contact devs."* We need permission from the aoe4world developers, or the data has to load in the user's browser.
+- **Game reference data:** [aoe4world/data](https://github.com/aoe4world/data) has unit, building, technology and upgrade stats as hosted JSON (`data.aoe4world.com`). It has no license file; its README says it is "ready for developers to use in any project." We should credit aoe4world. It reflects the **current patch**, while each game has its own `patch`, so measures for older games can be slightly off.
 - **Tech:** Next.js 16, React 19, TypeScript, Tailwind CSS 4 ([repo](https://github.com/iman244/aoe4analysis), public).
 - **Team and budget:** iman244 with Claude. No budget or deadline stated.
 
@@ -64,6 +67,8 @@ NN/g template: **Partial**
 
 - The player profile includes, per mode: rating history over time, civilization win rate and pick rate, and previous seasons (checked on player 4635035, 2026-10-22).
 - The game list gives map, duration, server, patch, average rating and MMR, and per player: civilization, result, rating and MMR before and after.
+- Game data and reference data link up through `pbgid`. Checked 2026-10-22: in game 256853280, `166417` is the Hardened Spearman (8 damage, 1.875 s attack interval) and `166389` is the Longbowman; upgrades `128070` and `171822` are Double Broadax and Specialized Pick.
+- `buildOrder` records when units were made and when they died (`destroyed`), so we can count the army a player has at any moment.
 - The game summary has enough data for a full single-game dashboard (sample game 256853280, Himeyama, rm_3v3, shared by iman244).
 
 ### How iman244's group reviews a game today (self-reported, 2026-10-22)
