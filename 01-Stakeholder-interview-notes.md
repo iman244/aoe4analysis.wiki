@@ -35,6 +35,8 @@ NN/g template: **Partial**
 | "See others the same way": share, or reuse on other players? | Both. |
 | What is a dashboard for? | Not only players. The objects are **players, civilizations, maps and games**. A dashboard can show one item or a group of them. Start with a **single game**. Anyone can open a dashboard someone else built and explore any game with it. |
 | What would you want to see to understand a lost match? | Wrong question. The app does not answer questions for players. It is a **platform**: it gives people the tools to build the dashboards they want, so they see a game through their own lens or explore its data. |
+| Have you used a chart or dashboard tool you liked or hated? | No. (So #7 Competitive analysis should look at dashboard builders as well as game-stats sites.) |
+| What would make the app a success a few months after launch? | People using it. |
 
 ### Business goals heard
 
@@ -52,7 +54,7 @@ NN/g template: **Partial**
 
 ### How stakeholders define success
 
-_Not asked yet._
+- **People using it.** Still to define in [#13 UX success metrics](13-UX-success-metrics): what counts as using it (building dashboards, opening them, sharing them) and how many people.
 
 ### What is already known
 
@@ -67,7 +69,7 @@ _Not asked yet._
 - **Assumption (Claude):** saving and sharing dashboards needs user accounts and a database.
 - **Open:** How do we get permission to use the game summary data?
 - **Open:** Who builds dashboards and who only browses them? Are they the same people?
-- **Open:** What does success look like?
+- **Open:** What does "people using it" mean in measurable terms?
 - **Open:** Does the app need Persian / right-to-left support?
 
 ## Feeds into
