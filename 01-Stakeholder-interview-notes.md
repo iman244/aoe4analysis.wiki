@@ -37,12 +37,14 @@ NN/g template: **Partial**
 | What would you want to see to understand a lost match? | Wrong question. The app does not answer questions for players. It is a **platform**: it gives people the tools to build the dashboards they want, so they see a game through their own lens or explore its data. |
 | Have you used a chart or dashboard tool you liked or hated? | No. (So #7 Competitive analysis should look at dashboard builders as well as game-stats sites.) |
 | What would make the app a success a few months after launch? | People using it. |
+| When you picture someone using the app, what are they doing? | Building a dashboard to share their way of thinking about a game. |
 
 ### Business goals heard
 
 - Build a **dashboard builder** for Age of Empires IV data, not a fixed set of analysis pages.
 - Give builders different charts and other ways to show data simply, so they can see a game through their own lens.
 - Let anyone browse dashboards others have built and open any game with them.
+- The key moment is **building to share**: a dashboard is how a person shows how they think about a game. People browsing are the audience for that.
 - Version 1: dashboards for a **single game**. Later: players, civilizations, maps, groups of games, and player game analysis.
 
 ### Constraints (budget, time, tech, legal)
@@ -68,7 +70,7 @@ NN/g template: **Partial**
 - **Corrected:** Claude framed questions around one player's needs. Wrong: the product is a tool for building dashboards, not a set of answers.
 - **Assumption (Claude):** saving and sharing dashboards needs user accounts and a database.
 - **Open:** How do we get permission to use the game summary data?
-- **Open:** Who builds dashboards and who only browses them? Are they the same people?
+- **Partly answered:** The main user is the **builder**, who shares their way of thinking. Browsers are the audience. Still open: who these builders are in the AoE4 community.
 - **Open:** What does "people using it" mean in measurable terms?
 - **Open:** Does the app need Persian / right-to-left support?
 
