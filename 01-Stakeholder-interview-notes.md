@@ -42,6 +42,7 @@ NN/g template: **Partial**
 | Walk me through the last time your group talked a game over. | They only have the in-game stats screen. Whoever knows aoe4world looks the game up there for more graphs. They discuss army composition, trade timing, map control, losing armies in 2v1 fights, timings, and whether upgrades were done before a battle. (Details below.) |
 | Where does aoe4world let you down? | No map control. It doesn't let you make the extra charts you think are useful. Example: **army DPS per player over time**, calculated from the units each player had, the upgrades they researched, and aoe4world's free unit and upgrade data. |
 | What would make you wince if the app got it wrong, even if it worked? | It being hard to use. Building dashboards and charts, and finding the data to build them from, must be **easy without instructions**. |
+| Playback of the whole interview: what's wrong or missing? | Correct overall. The site is **English only**. **Anyone** can build dashboards, not only creators or pros. |
 
 ### Business goals heard
 
@@ -59,6 +60,7 @@ NN/g template: **Partial**
 - **Game reference data:** [aoe4world/data](https://github.com/aoe4world/data) has unit, building, technology and upgrade stats as hosted JSON (`data.aoe4world.com`). It has no license file; its README says it is "ready for developers to use in any project." We should credit aoe4world. It reflects the **current patch**, while each game has its own `patch`, so measures for older games can be slightly off.
 - **Tech:** Next.js 16, React 19, TypeScript, Tailwind CSS 4 ([repo](https://github.com/iman244/aoe4analysis), public).
 - **Team and budget:** iman244 with Claude. No budget or deadline stated.
+- **Language:** English only.
 
 ### How stakeholders define success
 
@@ -94,10 +96,10 @@ NN/g template: **Partial**
 - **Corrected:** Claude framed questions around one player's needs. Wrong: the product is a tool for building dashboards, not a set of answers.
 - **Assumption (Claude):** saving and sharing dashboards needs user accounts and a database.
 - **Open:** How do we get permission to use the game summary data?
-- **Partly answered:** The main user is the **builder**, who shares their way of thinking. Browsers are the audience. Two builder groups named so far: **content creators and pros** like Beasty, who analyze games for an audience, and **friend groups** who review each game afterwards. These are persona candidates for [#9](09-Personas).
+- **Partly answered:** The main user is the **builder**, who shares their way of thinking. Browsers are the audience. **Anyone** can build dashboards. Examples named: **content creators and pros** like Beasty, who analyze games for an audience, and **friend groups** who review each game afterwards. These are persona candidates for [#9](09-Personas), not limits on who can build.
 - **Research lead:** watch iman244's group talk over a game for [#4 Field study observations](04-Field-study-observations).
 - **Open:** What does "people using it" mean in measurable terms?
-- **Open:** Does the app need Persian / right-to-left support?
+- **Answered:** The site is English only. No other languages and no right-to-left layout.
 
 ## Feeds into
 

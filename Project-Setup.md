@@ -4,7 +4,7 @@ Fill this in before starting Step 1.
 |---|---|
 | Product / feature | **aoe4analysis**: a platform where Age of Empires IV players build their own dashboards from game data and share them |
 | Problem we think we're solving | aoe4world's charts are fixed. Players can't look at a game through their own lens or explore its data the way they want. |
-| Target users (first guess) | AoE4 players who already use aoe4world, both people who build dashboards and people who browse them |
+| Target users (first guess) | Any AoE4 player, building or browsing dashboards. Examples: content creators and pros (such as Beasty) and friend groups who talk over their games. English only. |
 | Business owner | iman244 |
 | UX lead | iman244 (with Claude) |
 | Team | iman244 + Claude |
