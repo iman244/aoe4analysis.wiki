@@ -9,7 +9,7 @@ Fill this in before starting Step 1.
 | UX lead | iman244 (with Claude) |
 | Team | iman244 + Claude |
 | Start date | 2026-10-22 |
-| Target launch | Not set |
+| Target launch | No date |
 | Budget / constraints known now | No budget stated. Data comes from aoe4world; the rich single-game data has an access risk (see [#1](01-Stakeholder-interview-notes#constraints-budget-time-tech-legal)). |
 | Repo / design files / research folder links | [Repo](https://github.com/iman244/aoe4analysis) · [aoe4world API](https://aoe4world.com/api) · [Original process template](https://gitlab.com/iman244/ux-process-wiki) |
 

@@ -1,4 +1,4 @@
-**Step:** [1. Empathize](Step-1-Empathize) · **Status:** `In progress` · **Owner:** iman244 · **Last updated:** 2026-10-22
+**Step:** [1. Empathize](Step-1-Empathize) · **Status:** `Done` · **Owner:** iman244 · **Last updated:** 2026-10-22
 
 > **Goal:** Learn business goals, constraints, success criteria and what the team already knows or assumes.
 
@@ -43,6 +43,7 @@ NN/g template: **Partial**
 | Where does aoe4world let you down? | No map control. It doesn't let you make the extra charts you think are useful. Example: **army DPS per player over time**, calculated from the units each player had, the upgrades they researched, and aoe4world's free unit and upgrade data. |
 | What would make you wince if the app got it wrong, even if it worked? | It being hard to use. Building dashboards and charts, and finding the data to build them from, must be **easy without instructions**. |
 | Playback of the whole interview: what's wrong or missing? | Correct overall. The site is **English only**. **Anyone** can build dashboards, not only creators or pros. |
+| Is there a target date for the first version? | No date. |
 
 ### Business goals heard
 
@@ -59,7 +60,7 @@ NN/g template: **Partial**
 - **Rich single-game data is not in the public API.** The per-game summary (resources every 20 s, score over time, build order with timestamps, age-ups and landmarks, APM, kills and losses, totals gathered and spent, win reason) comes from aoe4world's game summary endpoint. A server request to it on 2026-10-22 got HTTP 429: *"This endpoint has dynamic content and is not suitable for bots, contact devs."* We need permission from the aoe4world developers, or the data has to load in the user's browser.
 - **Game reference data:** [aoe4world/data](https://github.com/aoe4world/data) has unit, building, technology and upgrade stats as hosted JSON (`data.aoe4world.com`). It has no license file; its README says it is "ready for developers to use in any project." We should credit aoe4world. It reflects the **current patch**, while each game has its own `patch`, so measures for older games can be slightly off.
 - **Tech:** Next.js 16, React 19, TypeScript, Tailwind CSS 4 ([repo](https://github.com/iman244/aoe4analysis), public).
-- **Team and budget:** iman244 with Claude. No budget or deadline stated.
+- **Team and budget:** iman244 with Claude. No budget. No target date (confirmed).
 - **Language:** English only.
 
 ### How stakeholders define success
@@ -120,11 +121,11 @@ When this output is done, tell the owners of these outputs.
 
 ## Definition of done
 
-- [ ] All inputs above are done and linked
-- [ ] Every section under Content is filled in, with evidence links
-- [ ] Reviewed by at least one other team member
-- [ ] Status set to `Done` here and in the [tracker](Tracker)
-- [ ] Owners of the outputs under "Feeds into" are told
+- [x] All inputs above are done and linked
+- [x] Every section under Content is filled in, with evidence links
+- [x] Reviewed by at least one other team member (iman244 confirmed the playback, 2026-10-22)
+- [x] Status set to `Done` here and in the [tracker](Tracker)
+- [x] Owners of the outputs under "Feeds into" are told
 
 ## References
 
