@@ -41,6 +41,7 @@ NN/g template: **Partial**
 | Who already shares their way of thinking about games? | Beasty (AoE4 pro and content creator); iman244; iman244's friends, who talk over each game afterwards: what went wrong and what they missed. |
 | Walk me through the last time your group talked a game over. | They only have the in-game stats screen. Whoever knows aoe4world looks the game up there for more graphs. They discuss army composition, trade timing, map control, losing armies in 2v1 fights, timings, and whether upgrades were done before a battle. (Details below.) |
 | Where does aoe4world let you down? | No map control. It doesn't let you make the extra charts you think are useful. Example: **army DPS per player over time**, calculated from the units each player had, the upgrades they researched, and aoe4world's free unit and upgrade data. |
+| What would make you wince if the app got it wrong, even if it worked? | It being hard to use. Building dashboards and charts, and finding the data to build them from, must be **easy without instructions**. |
 
 ### Business goals heard
 
@@ -61,6 +62,7 @@ NN/g template: **Partial**
 
 ### How stakeholders define success
 
+- **Failure even if it works:** the builder is hard to use. Making a dashboard, making a chart, and finding the data to use must all be easy without instructions.
 - **People using it.** Still to define in [#13 UX success metrics](13-UX-success-metrics): what counts as using it (building dashboards, opening them, sharing them) and how many people.
 
 ### What is already known
