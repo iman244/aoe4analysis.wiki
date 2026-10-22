@@ -34,7 +34,8 @@ NN/g template: **Yes**
   - Do they make, show or share stats and charts with others?
   - What data do they reach for first?
 - **Participants:** AoE4 players, starting with iman244's friends. Aim for 5 or more answers per round, and 3–5 follow-up chats.
-- **Form:** [How do you look back at your AoE4 games?](https://docs.google.com/forms/d/e/1FAIpQLSdba1arnmcmGjZ2pfCYjE4TOoTlfkYZ1HDLS7r0bEvYoR82rA/viewform). Built by iman244 and checked against this guide on 2026-10-22.
+- **Form:** [How do you look back at your AoE4 games?](https://docs.google.com/forms/d/e/1FAIpQLSdba1arnmcmGjZ2pfCYjE4TOoTlfkYZ1HDLS7r0bEvYoR82rA/viewform). Built by iman244 and checked against this guide on 2026-10-22. Short link: https://forms.gle/QgNATVdnwyZCesap9
+- **Where it was shared:** Twitch chat on Beasty's stream (posted by a moderator for iman244, 2026-10-22); r/aoe4 planned (Rule 3 allows one self-promotion post every 3 days); Siege Engineer Discord suggested.
 - **Schedule:** the form is ready to send. Chats follow as people sign up.
 
 ### Interview guide
