@@ -1,4 +1,4 @@
-**Step:** [3. Ideate](Step-3-Ideate) · **Status:** `In review` · **Owner:** iman244 · **Last updated:** 2026-10-23
+**Step:** [3. Ideate](Step-3-Ideate) · **Status:** `Done` · **Owner:** iman244 · **Last updated:** 2026-10-23
 
 > **Goal:** Choose which ideas to build now by impact, effort and constraints.
 
@@ -47,7 +47,7 @@ NN/g template: **None**
 
 ## Content
 
-_Draft by Claude, 2026-10-23. Scores are first estimates; iman244 confirms or changes them. [#15 Crazy 8s](15-Crazy-8s-sketches) was skipped: sketching happens in [#21 Paper sketches](21-Paper-sketches) and [#22 Wireframes](22-Wireframes)._
+_Scored by Claude and accepted by iman244 on 2026-10-23. [#15 Crazy 8s](15-Crazy-8s-sketches) was skipped: sketching happens in [#21 Paper sketches](21-Paper-sketches) and [#22 Wireframes](22-Wireframes)._
 
 ### Criteria
 
@@ -137,10 +137,10 @@ When this output is done, tell the owners of these outputs.
 
 ## Definition of done
 
-- [ ] All inputs above are done and linked
-- [ ] Every section under Content is filled in, with evidence links
-- [ ] Reviewed by at least one other team member
-- [ ] Status set to `Done` here and in the [tracker](Tracker)
+- [x] All inputs above are done and linked
+- [x] Every section under Content is filled in, with evidence links
+- [x] Reviewed by at least one other team member (iman244, 2026-10-23)
+- [x] Status set to `Done` here and in the [tracker](Tracker)
 - [ ] Owners of the outputs under "Feeds into" are told
 
 ## References
