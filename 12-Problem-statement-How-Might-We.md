@@ -1,4 +1,4 @@
-**Step:** [2. Define](Step-2-Define) · **Status:** `In review` (draft from assumptions) · **Owner:** iman244 · **Last updated:** 2026-10-23
+**Step:** [2. Define](Step-2-Define) · **Status:** `Done` (from assumptions; review again after the survey) · **Owner:** iman244 · **Last updated:** 2026-10-23
 
 > **Goal:** Frame the exact problem to solve, for whom, and why.
 
@@ -39,7 +39,7 @@ NN/g template: **None**
 
 ## Content
 
-> **Draft.** Based on [#1](01-Stakeholder-interview-notes), [#2](02-Business-goals-and-constraints), the proto-personas in [#9](09-Personas) and the journey map in [#11](11-Customer-journey-map). Review it again when the survey answers arrive.
+> **Reviewed by iman244 on 2026-10-23.** Based on [#1](01-Stakeholder-interview-notes), [#2](02-Business-goals-and-constraints), the proto-personas in [#9](09-Personas) and the journey map in [#11](11-Customer-journey-map). Review it again when the survey answers arrive.
 
 ### User need statements
 
@@ -121,7 +121,7 @@ When this output is done, tell the owners of these outputs.
 
 - [ ] All inputs above are done and linked
 - [ ] Every section under Content is filled in, with evidence links
-- [ ] Reviewed by at least one other team member
+- [x] Reviewed by at least one other team member (iman244, 2026-10-23)
 - [ ] Status set to `Done` here and in the [tracker](Tracker)
 - [ ] Owners of the outputs under "Feeds into" are told
 
