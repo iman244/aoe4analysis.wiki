@@ -21,7 +21,7 @@ Update this table whenever an output changes status. Status values: `Not started
 | 10 | [Empathy maps](10-Empathy-maps) | Not started | | | |
 | 11 | [Customer journey map](11-Customer-journey-map) | Not started | | | |
 | 12 | [Problem statement / How Might We](12-Problem-statement-How-Might-We) | Not started | | | |
-| 13 | [UX success metrics](13-UX-success-metrics) | In review | iman244 | | Draft; usage targets waiting for iman244 |
+| 13 | [UX success metrics](13-UX-success-metrics) | Done | iman244 | | Target: 100 weekly active people |
 
 ## 3. Ideate
 

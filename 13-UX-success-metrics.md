@@ -1,4 +1,4 @@
-**Step:** [2. Define](Step-2-Define) · **Status:** `In review` · **Owner:** iman244 · **Last updated:** 2026-10-23
+**Step:** [2. Define](Step-2-Define) · **Status:** `Done` · **Owner:** iman244 · **Last updated:** 2026-10-23
 
 > **Goal:** Define measurable targets: task success, time on task, SUS, conversion.
 
@@ -38,7 +38,7 @@ NN/g template: **None**
 
 ## Content
 
-_Draft by Claude, 2026-10-23, from [#1](01-Stakeholder-interview-notes) and [#2](02-Business-goals-and-constraints). There is no product yet, so every baseline is "none" and every target is a first guess. Targets are reset after launch, from [#38 Analytics](38-Analytics-data) and [#40 Survey scores](40-Survey-scores-SUS-NPS)._
+_Drafted by Claude and reviewed by iman244 on 2026-10-23, from [#1](01-Stakeholder-interview-notes) and [#2](02-Business-goals-and-constraints). There is no product yet, so every baseline is "none" and every target is a first guess. Targets are reset after launch, from [#38 Analytics](38-Analytics-data) and [#40 Survey scores](40-Survey-scores-SUS-NPS)._
 
 ### Metrics
 
@@ -70,8 +70,9 @@ _Draft by Claude, 2026-10-23, from [#1](01-Stakeholder-interview-notes) and [#2]
 
 | Metric | Definition | Baseline | Target | Method | Owner |
 |---|---|---|---|---|---|
-| Weekly builders | People who create or edit a dashboard in a week | None | _Waiting for iman244_ | Product analytics | iman244 |
-| Weekly viewers | People who open any dashboard in a week | None | _Waiting for iman244_ | Product analytics | iman244 |
+| **Weekly active people** | People who build, edit or open a dashboard in a week | None | **100** (set by iman244) | Product analytics | iman244 |
+| Weekly builders | The part of weekly active people who create or edit a dashboard | None | Tracked, no separate target _(Claude's call)_ | Product analytics | iman244 |
+| Weekly viewers | The part of weekly active people who only open dashboards | None | Tracked, no separate target _(Claude's call)_ | Product analytics | iman244 |
 | Returning builders | Builders who build or edit again within 30 days | None | 30% or more | Product analytics | iman244 |
 
 ### Link to business goals
@@ -81,7 +82,7 @@ _Draft by Claude, 2026-10-23, from [#1](01-Stakeholder-interview-notes) and [#2]
 | First-dashboard success, time to first chart, find-the-data success, ease rating, SUS | 1. Building is easy without instructions |
 | Games that load, calculated measures in use | 2. Single-game dashboards on the full data |
 | Dashboards shared, lens reuse | 3. Anyone can share and open any game through someone else's dashboard |
-| Weekly builders, weekly viewers, returning builders | 4. People use it |
+| Weekly active people, weekly builders, weekly viewers, returning builders | 4. People use it |
 
 ## Feeds into
 
@@ -106,10 +107,10 @@ When this output is done, tell the owners of these outputs.
 ## Definition of done
 
 - [x] All inputs above are done and linked
-- [ ] Every section under Content is filled in, with evidence links
-- [ ] Reviewed by at least one other team member
-- [ ] Status set to `Done` here and in the [tracker](Tracker)
-- [ ] Owners of the outputs under "Feeds into" are told
+- [x] Every section under Content is filled in, with evidence links
+- [x] Reviewed by at least one other team member (iman244, 2026-10-23)
+- [x] Status set to `Done` here and in the [tracker](Tracker)
+- [x] Owners of the outputs under "Feeds into" are told
 
 ## References
 
