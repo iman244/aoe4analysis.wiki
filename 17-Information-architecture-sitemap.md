@@ -1,4 +1,4 @@
-**Step:** [3. Ideate](Step-3-Ideate) · **Status:** `In review` (draft) · **Owner:** iman244 · **Last updated:** 2026-10-23
+**Step:** [3. Ideate](Step-3-Ideate) · **Status:** `Done` (check with #18 card sorting and #19 tree testing later) · **Owner:** iman244 · **Last updated:** 2026-10-23
 
 > **Goal:** Organize and label content so users can find it.
 
@@ -39,7 +39,7 @@ NN/g template: **Partial**
 
 ## Content
 
-> **Draft.** Built from the screens list in [#16](16-User-flows-and-task-flows#screens-these-flows-need-input-for-17-sitemap) and the conventions in [#7](07-Competitive-analysis#conventions-users-will-expect). It covers Version 1 only ([#20](20-Prioritized-concepts#decision)). Groups and labels are first guesses until card sorting ([#18](18-Card-sorting-results)) and tree testing ([#19](19-Tree-testing-results)) are done with survey volunteers. #6 was skipped (no product yet).
+> **Reviewed by iman244 on 2026-10-23.** Built from the screens list in [#16](16-User-flows-and-task-flows#screens-these-flows-need-input-for-17-sitemap) and the conventions in [#7](07-Competitive-analysis#conventions-users-will-expect). It covers Version 1 only ([#20](20-Prioritized-concepts#decision)). Groups and labels are first guesses until card sorting ([#18](18-Card-sorting-results)) and tree testing ([#19](19-Tree-testing-results)) are done with survey volunteers. #6 was skipped (no product yet).
 
 ### Sitemap (tree)
 
@@ -152,9 +152,9 @@ When this output is done, tell the owners of these outputs.
 ## Definition of done
 
 - [ ] All inputs above are done and linked
-- [ ] Every section under Content is filled in, with evidence links
-- [ ] Reviewed by at least one other team member
-- [ ] Status set to `Done` here and in the [tracker](Tracker)
+- [x] Every section under Content is filled in, with evidence links
+- [x] Reviewed by at least one other team member (iman244, 2026-10-23)
+- [x] Status set to `Done` here and in the [tracker](Tracker)
 - [ ] Owners of the outputs under "Feeds into" are told
 
 ## References

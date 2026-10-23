@@ -30,9 +30,9 @@ Update this table whenever an output changes status. Status values: `Not started
 | 14 | [Brainstorm ideas](14-Brainstorm-ideas) | Done | iman244 | | 39 ideas in 7 clusters; reviewed 2026-10-23 |
 | 15 | [Crazy 8s sketches](15-Crazy-8s-sketches) | Skipped (sketching happens in #21 and #22) | | | |
 | 16 | [User flows and task flows](16-User-flows-and-task-flows) | Done | iman244 | | 6 flows (0–5); reviewed 2026-10-23 |
-| 17 | [Information architecture / sitemap](17-Information-architecture-sitemap) | In review | iman244 | | Draft: 4 pages, 4 dialogs, stats menu |
+| 17 | [Information architecture / sitemap](17-Information-architecture-sitemap) | Done | iman244 | | 4 pages, 4 dialogs, stats menu; reviewed 2026-10-23 |
 | 18 | [Card sorting results](18-Card-sorting-results) | Not started | | | Do with survey volunteers |
-| 19 | [Tree testing results](19-Tree-testing-results) | Not started | | | |
+| 19 | [Tree testing results](19-Tree-testing-results) | Not started | | | Do with survey volunteers, after #18 |
 | 20 | [Prioritized concepts](20-Prioritized-concepts) | Done | iman244 | | 13 ideas in Version 1 (search a player added 2026-10-23) |
 
 ## 4. Prototype
