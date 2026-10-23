@@ -82,12 +82,13 @@ All 11 from [#12](12-Problem-statement-How-Might-We#how-might-we-questions). The
 | 37 | **Honest gaps.** The data menu lists "Map control: not in the data" with a short reason. | Claude (heard: map control, #1) | 11 |
 | 38 | **Request a measure.** A button for asking for a new measure, which also shows what people want. | Claude | 11, 5 |
 | 39 | **No account to start.** Build and share without signing in; sign in only to keep dashboards on a profile. | Claude (supposition in #2) | 1, 7 |
+| 40 | **Search a player.** In the "Pick a game" dialog, type a name, see that player's recent games, and pick one. Uses aoe4world's player search, autocomplete and games list. _Added 2026-10-23 after iman244 asked how to find other players' games._ | iman244, Claude | 1, 2 |
 
 ### Clusters
 
 | Cluster | Ideas | What it is about |
 |---|---|---|
-| **A. Fast way in** | 1, 2, 3, 4, 5, 39 | From "game ended" to the game in one step |
+| **A. Fast way in** | 1, 2, 3, 4, 5, 39, 40 | From "game ended" to the game in one step |
 | **B. Data in game words** | 6, 7, 8, 9, 14, 15, 37, 38 | Finding the right measure without knowing field names, including calculated ones |
 | **C. Chart first** | 10, 11, 12, 13, 16 | A chart appears before any choices; adjust afterwards |
 | **D. Analysis aids** | 18, 19, 20, 21, 22, 26 | Help with looking into a specific question: templates, fights, shared time cursor, team view, notes |

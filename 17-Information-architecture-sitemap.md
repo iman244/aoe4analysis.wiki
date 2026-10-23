@@ -48,6 +48,7 @@ NN/g template: **Partial**
 ```
 - Home                                   /
   - My last game (card)                  → opens the dashboard page
+  - Open a game (button)                 → Pick a game dialog
   - Gallery highlights                   → opens the dashboard page
   - New dashboard (button)               → opens the dashboard page in edit mode
 - Gallery                                /gallery
@@ -57,7 +58,7 @@ NN/g template: **Partial**
   - View mode
     - Game header (map, mode, result, players and civilizations)
     - Charts + time cursor
-    - Share · Open on my game · Make a copy
+    - Share · Open on my game · Open on another game · Make a copy
   - Edit mode (own dashboards only)
     - Stats menu (see below)
     - Add, move and resize charts
@@ -73,7 +74,8 @@ NN/g template: **Partial**
 - Sign up          username + Steam ID or Steam name (Flow 0)
 - Share            copy link
 - Publish          description, check on another game, publish to gallery
-- Pick a game      my last game, my recent games
+- Pick a game      my last game, my recent games,
+                   search a player → their recent games
 ```
 
 **Stats menu (the data a chart can show, grouped the way the in-game stats screen groups it)**
@@ -131,6 +133,7 @@ NN/g template: **Partial**
 - **Only three pages in the main navigation: Home, Gallery, My dashboards.** Everything else happens on one page, the dashboard page, because every flow in [#16](16-User-flows-and-task-flows) ends there.
 - **The dashboard page address holds both the dashboard and the game** (`/d/[dashboard]/[game]`), so a shared link always opens the same view (idea 23). The exact address format is decided in the build.
 - **View and edit are two modes of the same page**, not two pages. You can only edit your own dashboards; others' show "Make a copy" (idea 27).
+- **Finding any player's game lives in the Pick a game dialog** (search a player → their recent games), so it is reachable from Home and from any dashboard without adding a page.
 - **Dialogs instead of pages** for sign-up, share, publish and picking a game. They are short steps inside a flow, and opening them shouldn't lose your place.
 - **The stats menu follows the in-game stats screen's groups** (Score, Economy, Military, Technology), which every player already knows. Calculated stats sit next to raw ones in the same group (idea 14), marked "calculated".
 - **"Not in the data" is a visible group**, so players looking for map control get an answer instead of searching (Flow 1 error path).

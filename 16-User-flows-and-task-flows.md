@@ -97,7 +97,7 @@ flowchart LR
 - **Steps:**
   1. The link opens the dashboard on the shared game, in **view mode**. No account is needed.
   2. They explore: move the time cursor and hover over charts.
-  3. Optional: **"Open on my game"** shows the same dashboard on their own last game (Flow 0 runs if needed).
+  3. Optional: **"Open on my game"** shows the same dashboard on their own last game (Flow 0 runs if needed), or **"Open on another game"** lets them pick any player's game (Flow 6).
   4. Optional: **"Make a copy"** to change it (Flow 5).
 - **Decision points:** Just look, use it on my game, or copy it?
 - **Success end state:** They see the shared view, or the same dashboard on their own game.
@@ -193,18 +193,45 @@ flowchart LR
   D --> E["Save, share or publish"]
 ```
 
+### Flow 6: Open another player's game
+
+- **Persona:** The Analyst Creator (also anyone curious about a friend's or a pro's game).
+- **Entry point:** "Open a game" on Home, "Open on another game" on the dashboard page, or "New dashboard".
+- **Steps:**
+  1. The **Pick a game** dialog opens, showing my last game and my recent games.
+  2. They type a player's name in **Search a player**. Names are suggested as they type (#40).
+  3. They pick the player and see that player's recent games (map, mode, result, date).
+  4. They pick a game. It opens in the current dashboard, or in the starter dashboard if they came from Home.
+- **Decision points:** Which player? Which game?
+- **Success end state:** Another player's game, seen through the dashboard they chose.
+- **Error paths:**
+  - No player matches: say so and keep the search open.
+  - The player's match history is private, or a game's summary can't be loaded: say so, and let them pick another game.
+- **No account needed** to search and view.
+
+```mermaid
+flowchart LR
+  A["Open a game / Open on another game"] --> B["Pick a game dialog"]
+  B --> C{"Whose game?"}
+  C -- "Mine" --> D["My last or recent games"]
+  C -- "Someone else" --> E["Search a player"]
+  E --> F["Their recent games"]
+  D --> G["Game opens in the dashboard"]
+  F --> G
+```
+
 ### Screens these flows need (input for [#17 Sitemap](17-Information-architecture-sitemap))
 
 | Screen | Used in flows | What it holds |
 |---|---|---|
-| **Home** | 1, 3, 4 | My last game, gallery highlights, "New dashboard" |
+| **Home** | 1, 3, 4, 6 | My last game, "Open a game", gallery highlights, "New dashboard" |
 | **Sign-up dialog** | 0 | Username, Steam ID or Steam name |
-| **Dashboard on a game** (view mode) | 1, 2, 4 | Game header, charts, time cursor, Share, Open on my game, Make a copy |
+| **Dashboard on a game** (view mode) | 1, 2, 4, 6 | Game header, charts, time cursor, Share, Open on my game, Open on another game, Make a copy |
 | **Dashboard on a game** (edit mode) | 1, 3, 5 | Same, plus the data menu, adding and arranging charts, name and save |
 | **Share dialog** | 1, 2, 3 | Copy link |
 | **Publish dialog** | 3, 5 | Description, check on another game, publish |
 | **Gallery** | 2, 4 | Tabs, dashboard cards |
-| **Game picker** | 2, 4 | My last game and my recent games _(Claude's call: a short recent-games list keeps "open on another game" possible in Version 1)_ |
+| **Pick a game** (dialog) | 2, 4, 6 | My last game, my recent games, **search a player** and their recent games (#40) |
 | **My dashboards** | 3, 5 | The dashboards I saved or copied _(Claude's call)_ |
 
 ## Feeds into

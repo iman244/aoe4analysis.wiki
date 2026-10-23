@@ -71,6 +71,7 @@ Ideas are from [#14](14-Brainstorm-ideas), with the same numbers.
 | 23. One link, full view | 5 | 5 | 2 | 18 | **Version 1** |
 | 10. Drop to chart | 5 | 5 | 3 | 17 | **Version 1** |
 | 14. Calculated measures in the same menu | 4 | 5 | 1 | 17 | **Version 1** |
+| 40. Search a player | 5 | 4 | 2 | 16 | **Version 1** (added 2026-10-23) |
 | 15. Ready-made calculated measures | 5 | 5 | 4 | 16 | **Version 1** |
 | 18. Question templates | 5 | 4 | 2 | 16 | **Version 1** |
 | 21. Shared time cursor | 5 | 4 | 2 | 16 | **Version 1** |
@@ -107,9 +108,9 @@ Ideas are from [#14](14-Brainstorm-ideas), with the same numbers.
 
 ### Decision
 
-**Version 1 (12 ideas):** 1. "My last game" on the home page, 6. Data menu in game words, 11. Starter dashboard, 23. One link, full view, 10. Drop to chart, 14. Calculated measures in the same menu, 15. Ready-made calculated measures, 18. Question templates, 21. Shared time cursor, 27. View first, copy to edit, 9. One-line explanations, 29. Gallery.
+**Version 1 (13 ideas):** 1. "My last game" on the home page, 6. Data menu in game words, 11. Starter dashboard, 23. One link, full view, 10. Drop to chart, 14. Calculated measures in the same menu, 15. Ready-made calculated measures, 18. Question templates, 21. Shared time cursor, 27. View first, copy to edit, 9. One-line explanations, 29. Gallery, 40. Search a player.
 
-Together they cover the core of the Squad Reviewer's journey ([#11](11-Customer-journey-map)): **open my last game → see it through a starter dashboard → add charts from a data menu in game words, including calculated measures → look at one moment across every chart → share one link → others open it, copy it to edit, or find dashboards in the gallery.**
+Together they cover the core of the Squad Reviewer's journey ([#11](11-Customer-journey-map)): **open my last game (or search for any player's game) → see it through a starter dashboard → add charts from a data menu in game words, including calculated measures → look at one moment across every chart → share one link → others open it, copy it to edit, or find dashboards in the gallery.**
 
 **Next (1.1):** 2. Paste anything, 7. Search the data, 30. Try it on your game, 34. Default dashboard, 13. Chart suggestions, 39. No account to start, 22. Team view, 31. Quality signals.
 
