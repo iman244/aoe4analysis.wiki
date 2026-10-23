@@ -30,33 +30,24 @@ NN/g template: **Partial**
 
 > **Draft.** Built from the proto-personas ([#9](09-Personas)), the Squad Reviewer journey ([#11](11-Customer-journey-map)) and the Version 1 ideas in [#20](20-Prioritized-concepts). Idea numbers in brackets, like (#23), refer to [#14](14-Brainstorm-ideas). Choices marked _(Claude's call)_ are open to change.
 
-### Flow 0: Say who you are (used inside other flows)
+### Flow 0: Sign up (used inside other flows)
 
 - **Persona:** Any.
-- **Entry point:** The first time someone does something that needs to know who they are: opening "my last game", saving or publishing.
+- **Entry point:** The first time someone does something that needs an account: opening "my last game", saving, sharing a changed dashboard or publishing.
 - **Steps:**
-  1. The app asks: "Who are you? Type your Steam ID or Steam name."
-  2. The app looks the player up on aoe4world.
-  3. It shows the matching player (name, country, rank) and asks "Is this you?"
-  4. The person confirms. The app remembers them in this browser.
-- **Decision points:** Did the search find one player, several, or none?
-- **Success end state:** The app knows the person's AoE4 profile; "my last game" works.
-- **Error paths:**
-  - Several players share the name: show a short list (name, country, rank, last game) to pick from, and suggest the Steam ID for an exact match.
-  - No player found: say so and suggest trying the Steam ID.
-- **Notes:** No password (decision in [#20](20-Prioritized-concepts#decision)). Steam sign-in replaces this later.
+  1. They pick a **username** (any name they like).
+  2. They fill in a **Steam ID or Steam name**. This is the AoE4 player whose games "my last game" shows.
+  3. Done. The app trusts what they typed and does not check it (iman244, 2026-10-23).
+- **Decision points:** None.
+- **Success end state:** They have an account, and "my last game" works.
+- **Error paths:** The Steam ID or name doesn't match any AoE4 player: "my last game" says so, and they can change the field in their account.
+- **Left to the build:** whether there is a password; what happens if a Steam name matches several players.
 
 ```mermaid
 flowchart LR
-  A["Needs to know who you are"] --> B["Type Steam ID or name"]
-  B --> C{"Matches?"}
-  C -- "One" --> D["Is this you?"]
-  C -- "Several" --> E["Pick from a list"]
-  C -- "None" --> F["Try your Steam ID"]
-  E --> D
-  F --> B
-  D -- "Yes" --> G["Remembered in this browser"]
-  D -- "No" --> B
+  A["Needs an account"] --> B["Pick a username"]
+  B --> C["Steam ID or Steam name"]
+  C --> D["Done"]
 ```
 
 ### Flow 1: Review my last game with the squad
@@ -64,7 +55,7 @@ flowchart LR
 - **Persona:** The Squad Reviewer.
 - **Entry point:** The game just ended; they open the app's home page.
 - **Steps:**
-  1. Home shows **"My last game"** with map, mode, result and each player's civilization (#1). The first time, Flow 0 runs.
+  1. Home shows **"My last game"** with map, mode, result and each player's civilization (#1). The first time, they sign up (Flow 0).
   2. They open it. The game appears in a **starter dashboard**, "Match overview" (#11), or they pick a **question template** such as "Did trade pay off?" (#18).
   3. They look into a specific question. They move the **time cursor**, and every chart shows the same moment (#21).
   4. They need a chart that isn't there. They open the **data menu** (Economy, Military, Tech and upgrades, Ages and landmarks, Events) (#6), read the one-line explanation (#9), and pick a measure such as "Army DPS" (#14, #15).
@@ -82,7 +73,7 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-  A["Home"] --> B{"Known who you are?"}
+  A["Home"] --> B{"Signed up?"}
   B -- "No" --> C["Flow 0"]
   B -- "Yes" --> D["My last game"]
   C --> D
@@ -104,7 +95,7 @@ flowchart LR
 - **Persona:** The Lens Borrower (and the rest of the squad in Flow 1).
 - **Entry point:** A link in Discord, Reddit or Twitch.
 - **Steps:**
-  1. The link opens the dashboard on the shared game, in **view mode**. No identification is needed.
+  1. The link opens the dashboard on the shared game, in **view mode**. No account is needed.
   2. They explore: move the time cursor and hover over charts.
   3. Optional: **"Open on my game"** shows the same dashboard on their own last game (Flow 0 runs if needed).
   4. Optional: **"Make a copy"** to change it (Flow 5).
@@ -162,7 +153,7 @@ flowchart LR
 - **Entry point:** "Gallery" from the home page.
 - **Steps:**
   1. The gallery lists dashboards with Trending, New and Top tabs (#29). Each card shows the name, author, description and a preview picture.
-  2. They open one. It opens on **their last game** if the app knows who they are; otherwise on an example game, with "Open on my game" _(Claude's call)_.
+  2. They open one. It opens on **their last game** if they are signed up; otherwise on an example game, with "Open on my game" _(Claude's call)_.
   3. They read it, or share it, or make a copy.
 - **Decision points:** Which dashboard? Use it as it is, or copy it?
 - **Success end state:** Their own game, seen through someone else's dashboard.
@@ -171,7 +162,7 @@ flowchart LR
 ```mermaid
 flowchart LR
   A["Gallery"] --> B["Pick a dashboard"]
-  B --> C{"Know who you are?"}
+  B --> C{"Signed up?"}
   C -- "Yes" --> D["Opens on my last game"]
   C -- "No" --> E["Opens on an example game"]
   E --> F["Open on my game: Flow 0"]
@@ -207,7 +198,7 @@ flowchart LR
 | Screen | Used in flows | What it holds |
 |---|---|---|
 | **Home** | 1, 3, 4 | My last game, gallery highlights, "New dashboard" |
-| **"Who are you?" dialog** | 0 | Steam ID or name, matching players, confirm |
+| **Sign-up dialog** | 0 | Username, Steam ID or Steam name |
 | **Dashboard on a game** (view mode) | 1, 2, 4 | Game header, charts, time cursor, Share, Open on my game, Make a copy |
 | **Dashboard on a game** (edit mode) | 1, 3, 5 | Same, plus the data menu, adding and arranging charts, name and save |
 | **Share dialog** | 1, 2, 3 | Copy link |

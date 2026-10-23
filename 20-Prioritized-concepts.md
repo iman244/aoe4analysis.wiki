@@ -113,8 +113,7 @@ Together they cover the core of the Squad Reviewer's journey ([#11](11-Customer-
 
 **Next (1.1):** 2. Paste anything, 7. Search the data, 30. Try it on your game, 34. Default dashboard, 13. Chart suggestions, 39. No account to start, 22. Team view, 31. Quality signals.
 
-**Identity (decided by iman244, 2026-10-23):** Version 1 has **no real sign-in**. People say who they are by typing their **Steam ID or Steam name**; the app looks up their AoE4 profile through the aoe4world player search (search by Steam ID returns the exact player, checked 2026-10-23). **Sign in with Steam** comes later, when we publish. Anyone can view dashboards without identifying themselves.
-- _Known risk (Claude):_ without real sign-in, anyone can type someone else's name, so author credit can't be trusted yet. That is acceptable until Steam sign-in arrives.
+**Identity (decided by iman244, 2026-10-23):** Version 1 has a **simple sign-up**: a username of the person's choice, plus a field for a **Steam ID or Steam name**. The app trusts what they type and does not check it. **Sign in with Steam** comes later, when we publish. Anyone can view dashboards without an account.
 
 ### Parked ideas
 

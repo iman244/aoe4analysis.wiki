@@ -85,7 +85,7 @@ _Order confirmed by iman244, 2026-10-22._
 | Team | iman244 with Claude. | Keep the scope small. |
 | Budget and time | No budget, no date. | Prefer free hosting and free services. |
 | Tech | Next.js 16, React 19, TypeScript, Tailwind CSS 4. | Built on the existing repo. |
-| Identity | Version 1: no real sign-in; people type their Steam ID or Steam name. Steam sign-in later, when we publish (iman244, 2026-10-23). | Author names can't be verified yet. |
+| Identity | Version 1: simple sign-up with any username, plus a Steam ID or Steam name field that the app trusts without checking. Steam sign-in later, when we publish (iman244, 2026-10-23). | Simple to build; who someone is can't be verified yet. |
 
 ### Stakeholder map
 
