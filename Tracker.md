@@ -17,7 +17,7 @@ Update this table whenever an output changes status. Status values: `Not started
 | # | Output | Status | Owner | Due | Notes |
 |---|---|---|---|---|---|
 | 8 | [Affinity diagram (themes)](08-Affinity-diagram-themes) | Not started | | | |
-| 9 | [Personas](09-Personas) | Not started | | | |
+| 9 | [Personas](09-Personas) | In progress | iman244 | | Proto-personas (assumptions) until #3 survey answers arrive |
 | 10 | [Empathy maps](10-Empathy-maps) | Not started | | | |
 | 11 | [Customer journey map](11-Customer-journey-map) | Not started | | | |
 | 12 | [Problem statement / How Might We](12-Problem-statement-How-Might-We) | Not started | | | |
