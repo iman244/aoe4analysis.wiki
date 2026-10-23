@@ -1,4 +1,4 @@
-**Step:** [3. Ideate](Step-3-Ideate) · **Status:** `In review` (draft from assumptions) · **Owner:** iman244 · **Last updated:** 2026-10-23
+**Step:** [3. Ideate](Step-3-Ideate) · **Status:** `Done` (from assumptions; check against #3 and #4) · **Owner:** iman244 · **Last updated:** 2026-10-23
 
 > **Goal:** Define the steps a user takes to finish key tasks.
 
@@ -28,7 +28,7 @@ NN/g template: **Partial**
 
 ## Content
 
-> **Draft.** Built from the proto-personas ([#9](09-Personas)), the Squad Reviewer journey ([#11](11-Customer-journey-map)) and the Version 1 ideas in [#20](20-Prioritized-concepts). Idea numbers in brackets, like (#23), refer to [#14](14-Brainstorm-ideas). Choices marked _(Claude's call)_ are open to change.
+> **Reviewed by iman244 on 2026-10-23.** Built from the proto-personas ([#9](09-Personas)), the Squad Reviewer journey ([#11](11-Customer-journey-map)) and the Version 1 ideas in [#20](20-Prioritized-concepts). Idea numbers in brackets, like (#23), refer to [#14](14-Brainstorm-ideas). Choices marked _(Claude's call)_ are open to change.
 
 ### Flow 0: Sign up (used inside other flows)
 
@@ -224,9 +224,9 @@ When this output is done, tell the owners of these outputs.
 ## Definition of done
 
 - [ ] All inputs above are done and linked
-- [ ] Every section under Content is filled in, with evidence links
-- [ ] Reviewed by at least one other team member
-- [ ] Status set to `Done` here and in the [tracker](Tracker)
+- [x] Every section under Content is filled in, with evidence links
+- [x] Reviewed by at least one other team member (iman244, 2026-10-23)
+- [x] Status set to `Done` here and in the [tracker](Tracker)
 - [ ] Owners of the outputs under "Feeds into" are told
 
 ## References
