@@ -19,7 +19,7 @@ Update this table whenever an output changes status. Status values: `Not started
 | 8 | [Affinity diagram (themes)](08-Affinity-diagram-themes) | Not started | | | |
 | 9 | [Personas](09-Personas) | In progress | iman244 | | Proto-personas (assumptions) until #3 survey answers arrive |
 | 10 | [Empathy maps](10-Empathy-maps) | Not started | | | |
-| 11 | [Customer journey map](11-Customer-journey-map) | Not started | | | |
+| 11 | [Customer journey map](11-Customer-journey-map) | In progress | iman244 | | Squad Reviewer draft (assumptions); current and future state |
 | 12 | [Problem statement / How Might We](12-Problem-statement-How-Might-We) | Not started | | | |
 | 13 | [UX success metrics](13-UX-success-metrics) | Done | iman244 | | Target: 100 weekly active people |
 
