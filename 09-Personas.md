@@ -27,7 +27,7 @@ NN/g template: **None**
 
 ## Content
 
-> **These are proto-personas: assumptions, not research results yet.** They are built from the stakeholder interview ([#1](01-Stakeholder-interview-notes)) and the competitive analysis ([#7](07-Competitive-analysis)), because the inputs above (#3 survey, #4 field study, #8 themes) aren't ready. NN/g treats proto-personas as a valid starting point, as long as they are checked against research ([Proto-personas](https://www.nngroup.com/articles/persona-types/)). Each point is tagged **(heard)** if iman244 said it, **(seen)** if it was found in research, or **(assumption)**. When the survey answers arrive, each point is confirmed, changed or removed.
+> **These are proto-personas: assumptions, not research results yet.** Reviewed and accepted by iman244 on 2026-10-23. They are built from the stakeholder interview ([#1](01-Stakeholder-interview-notes)) and the competitive analysis ([#7](07-Competitive-analysis)), because the inputs above (#3 survey, #4 field study, #8 themes) aren't ready. NN/g treats proto-personas as a valid starting point, as long as they are checked against research ([Proto-personas](https://www.nngroup.com/articles/persona-types/)). Each point is tagged **(heard)** if iman244 said it, **(seen)** if it was found in research, or **(assumption)**. When the survey answers arrive, each point is confirmed, changed or removed.
 
 ### Persona: The Squad Reviewer
 
