@@ -50,10 +50,10 @@ NN/g template: **Yes**
 
 ### Scenario and expectations
 
-**Scenario:** The squad just lost a 3v3. Everyone has a different idea of why: one says the army composition was wrong, another says going for trade early hurt, a third says they got caught 2v1. **(heard)** They have a few minutes before queueing again. **(assumption)**
+**Scenario:** The squad just lost a 3v3. Together they analyse the game: was the army composition right, did going for trade early help or hurt, what happened when they got caught 2v1, were their timings and upgrades on time? **(heard)** They have a few minutes before queueing again. **(assumption)**
 
 **Expectations:**
-- Find out quickly who is right, using data rather than memory. **(heard)**
+- Understand what happened and what they missed, using data rather than memory. **(heard)**
 - Show the others, so everyone is looking at the same thing. **(heard)**
 - Be back in the queue soon. **(assumption)**
 
@@ -66,7 +66,7 @@ NN/g template: **Yes**
 | 1. Game ends | Sees the result screen; the team starts talking on voice | "What went wrong there?" | Frustrated, curious **(assumption)** | Everyone remembers the game differently | Start from a question, not from a stats page |
 | 2. First look | Opens the in-game stats screen **(heard)** | "Our score dropped here, but why?" | Unsure | The stats are limited **(heard)** and vanish when you leave the screen **(assumption)** | Get to the full data in one step from "my last game" |
 | 3. Dig deeper | The one who knows aoe4world searches for the game and opens the summary **(heard)** | "Where's the chart for army composition at 12 minutes?" | Hopeful, then limited | One chart at a time, with a dropdown **(seen, [#7](07-Competitive-analysis))**; no custom charts such as army DPS **(heard)**; no map control **(heard)** | Let them make the exact chart they need; offer calculated measures |
-| 4. Argue | Describes what they see to the others, or shares their screen **(assumption)** | "Look, our army fell apart here, and we hadn't got the upgrades yet" | Engaged, sometimes defensive | Hard to point at the exact moment; others can't explore it themselves **(assumption)** | One shared link that opens the same view for everyone |
+| 4. Analyse together | Describes what they see to the others, or shares their screen **(assumption)** | "Look, our army fell apart here, and we hadn't got the upgrades yet" | Engaged, focused | Hard to point at the exact moment; others can't explore it themselves **(assumption)** | One shared link that opens the same view for everyone |
 | 5. Move on | Queues again, often without settling it **(assumption)** | "Whatever, next game." | Unresolved | The lesson is lost; the next review starts from zero **(assumption)** | Save the dashboard so next game's review starts already set up |
 
 **With the app (future state, a hypothesis to design and test)**
@@ -75,15 +75,15 @@ NN/g template: **Yes**
 |---|---|---|---|---|---|
 | 1. Game ends | Opens the app (or a link a friend posted) | "Let's check it properly." | Curious | Searching for the game | Offer "my last game" right away; accept a pasted aoe4world link |
 | 2. Open the game through a dashboard | Picks their squad's usual dashboard, or a popular one | "Our usual view is fine." | Confident | Starting from an empty page | Start from a ready dashboard or the last one they used |
-| 3. Make the point | Adds or changes a chart: picks "army DPS", and it appears for every player with age-ups marked | "There, that's where we lost the fight." | In control | Analyst jargon, typing field names, choosing a chart before seeing the data **(seen, [#7](07-Competitive-analysis))** | Data menu in game words; chart appears first; suggestions with previews |
+| 3. Analyse | Adds or changes a chart: picks "army DPS", and it appears for every player with age-ups marked | "There, that's where we lost the fight, and why." | In control | Analyst jargon, typing field names, choosing a chart before seeing the data **(seen, [#7](07-Competitive-analysis))** | Data menu in game words; chart appears first; suggestions with previews |
 | 4. Share | Copies the link into the squad's Discord | "Open this." | Satisfied | Others seeing a different view | One link opens the same game in the same dashboard |
-| 5. Discuss | Everyone opens it, explores, maybe tweaks a copy | "Okay, it was the upgrades." | Resolved | Edits by one person breaking another's view | Copy to edit (remix); the original stays as it was |
+| 5. Discuss | Everyone opens it, explores, maybe tweaks a copy | "Okay, so the upgrades came too late." | Resolved | Edits by one person breaking another's view | Copy to edit (remix); the original stays as it was |
 | 6. Next game | Opens the saved dashboard on the new game | "Same view, new game." | Quick | Rebuilding everything | Saved dashboards open any game |
 
 ### Insights
 
 1. **The review is social and happens in a short gap between games.** Speed and sharing matter more than depth of features. **(heard + assumption)**
-2. **It starts from a question or an argument, not a curiosity about stats.** The builder should help answer "who was right?" quickly. **(heard)**
+2. **It is a shared analysis of the game: what happened and what they missed.** It is not a debate about who was right. The builder should help the squad look into specific questions together (army composition, trade timing, fights, timings, upgrades). **(heard, corrected by iman244 on 2026-10-23)**
 3. **"My last game" is the main way in.** Searching for a game is a step to remove. **(assumption, partly seen: AoE4World's /games/last endpoint exists for this)**
 4. **Everyone needs to see the same thing.** The link must carry both the game and the dashboard. **(heard + seen, [#7](07-Competitive-analysis))**
 5. **A dashboard pays off the second time.** Saving the squad's view turns every later review into "open, look, talk". **(assumption)**

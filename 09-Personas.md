@@ -34,7 +34,7 @@ NN/g template: **None**
 - **Segment / role:** A player who plays team games with the same friends and talks over each game with them afterwards. Builds dashboards. **(heard)**
 - **Goals:**
   - Find out what went wrong and what the team missed. **(heard)**
-  - Settle team arguments with data: army composition, trade timing, map control, losing armies in 2v1 fights, timings, upgrades before a battle. **(heard)**
+  - Analyse the game together with data: army composition, trade timing, map control, losing armies in 2v1 fights, timings, upgrades before a battle. It is a shared analysis, not a debate. **(heard)**
   - Show friends their point of view through a dashboard they built. **(heard)**
 - **Behaviors:**
   - Plays almost every day; uses aoe4world daily. **(heard: iman244)**
