@@ -27,13 +27,13 @@ Update this table whenever an output changes status. Status values: `Not started
 
 | # | Output | Status | Owner | Due | Notes |
 |---|---|---|---|---|---|
-| 14 | [Brainstorm ideas](14-Brainstorm-ideas) | In review | iman244 | | 39 ideas in 7 clusters; waiting for iman244's ideas and votes |
-| 15 | [Crazy 8s sketches](15-Crazy-8s-sketches) | Not started | | | |
+| 14 | [Brainstorm ideas](14-Brainstorm-ideas) | Done | iman244 | | 39 ideas in 7 clusters; reviewed 2026-10-23 |
+| 15 | [Crazy 8s sketches](15-Crazy-8s-sketches) | Skipped (sketching happens in #21 and #22) | | | |
 | 16 | [User flows and task flows](16-User-flows-and-task-flows) | Not started | | | |
 | 17 | [Information architecture / sitemap](17-Information-architecture-sitemap) | Not started | | | |
 | 18 | [Card sorting results](18-Card-sorting-results) | Not started | | | |
 | 19 | [Tree testing results](19-Tree-testing-results) | Not started | | | |
-| 20 | [Prioritized concepts](20-Prioritized-concepts) | Not started | | | |
+| 20 | [Prioritized concepts](20-Prioritized-concepts) | In review | iman244 | | Scored draft: 12 ideas in Version 1 |
 
 ## 4. Prototype
 

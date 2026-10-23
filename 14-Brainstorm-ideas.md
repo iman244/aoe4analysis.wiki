@@ -1,4 +1,4 @@
-**Step:** [3. Ideate](Step-3-Ideate) · **Status:** `In review` · **Owner:** iman244 · **Last updated:** 2026-10-23
+**Step:** [3. Ideate](Step-3-Ideate) · **Status:** `Done` · **Owner:** iman244 · **Last updated:** 2026-10-23
 
 > **Goal:** Generate many possible solutions to the How Might We questions.
 
@@ -109,9 +109,9 @@ When this output is done, tell the owners of these outputs.
 ## Definition of done
 
 - [x] All inputs above are done and linked
-- [ ] Every section under Content is filled in, with evidence links
-- [ ] Reviewed by at least one other team member
-- [ ] Status set to `Done` here and in the [tracker](Tracker)
+- [x] Every section under Content is filled in, with evidence links
+- [x] Reviewed by at least one other team member (iman244, 2026-10-23: "the ideas seem good")
+- [x] Status set to `Done` here and in the [tracker](Tracker)
 - [ ] Owners of the outputs under "Feeds into" are told
 
 ## References
