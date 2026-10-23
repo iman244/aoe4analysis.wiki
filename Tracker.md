@@ -27,7 +27,7 @@ Update this table whenever an output changes status. Status values: `Not started
 
 | # | Output | Status | Owner | Due | Notes |
 |---|---|---|---|---|---|
-| 14 | [Brainstorm ideas](14-Brainstorm-ideas) | Not started | | | |
+| 14 | [Brainstorm ideas](14-Brainstorm-ideas) | In review | iman244 | | 39 ideas in 7 clusters; waiting for iman244's ideas and votes |
 | 15 | [Crazy 8s sketches](15-Crazy-8s-sketches) | Not started | | | |
 | 16 | [User flows and task flows](16-User-flows-and-task-flows) | Not started | | | |
 | 17 | [Information architecture / sitemap](17-Information-architecture-sitemap) | Not started | | | |
