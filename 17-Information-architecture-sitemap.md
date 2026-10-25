@@ -41,114 +41,118 @@ NN/g template: **Partial**
 
 > **Reviewed by iman244 on 2026-10-23.** Built from the screens list in [#16](16-User-flows-and-task-flows#screens-these-flows-need-input-for-17-sitemap) and the conventions in [#7](07-Competitive-analysis#conventions-users-will-expect). It covers Version 1 only ([#20](20-Prioritized-concepts#decision)). Groups and labels are first guesses until card sorting ([#18](18-Card-sorting-results)) and tree testing ([#19](19-Tree-testing-results)) are done with survey volunteers. #6 was skipped (no product yet).
 
-> **Updated on 2026-10-25 (Claude's draft, waiting for iman244's review).** Built from the new task list and Flows 7–9 in [#16](16-User-flows-and-task-flows#tasks), and the two journeys in [#11](11-Customer-journey-map). It adds the **objects** the app is about, a **page type** for every page, and the **1v1 board** and **map** as tabs of one Game page. The stats menu below is unchanged. What changed is listed under [What changed on 2026-10-25](#what-changed-on-2026-10-25).
+> **Updated on 2026-10-25.** Built from the task list and Flows 7–9 in [#16](16-User-flows-and-task-flows#tasks), and the two journeys in [#11](11-Customer-journey-map). It adds the **objects** the app is about and a **page type** for every page.
+>
+> **Scope decided by iman244 on 2026-10-25:** for now nobody can create dashboards, and the Game page is the 1v1 board that's already built. **Dashboards, the gallery, the Dashboard tab and the Map tab move to a later phase** and aren't being developed now. They stay on this page, marked **Later**, so the sitemap is ready for them. What changed is listed under [What changed on 2026-10-25](#what-changed-on-2026-10-25).
 
 ### How the pages were found
 
 1. **Tasks** ([#16](16-User-flows-and-task-flows#tasks)) are what people come to do: verbs, such as "look at my last game".
-2. **Objects** are the things those tasks are about: nouns, such as a Game or a Dashboard.
+2. **Objects** are the things those tasks are about: nouns, such as a Game or a Player.
 3. Every object people open gets an **object page**. Every task that needs its own steps gets a **task page** or a dialog. Collections of objects get a **list page**. Finding one object by name is a **search**.
 4. The **sitemap** puts those pages in a tree, with Home as the hub that leads to the top tasks.
 
 ### Objects
 
-| Object | What it is | What it holds | Where people see it |
-|---|---|---|---|
-| **Game** | One match | Map, mode, date, result, 2–8 players, the aoe4world summary, maybe the replay file | **Game page** (its own object page) |
-| **Player** | An AoE4 player | Name, civilization in each game, recent games | Pick a game (search), the Game page header |
-| **Dashboard** | A set of charts that opens on any game | Name, author, description, charts, "based on" credit | Game page, Dashboard tab; Gallery; My dashboards |
-| **Chart** | One stat drawn over game time | One stat from the stats menu | Inside a dashboard |
-| **Account** | The person using the app | Username, the Steam ID or name of their Player | My dashboards |
-| Civilization, unit, building, upgrade, landmark | The game's own reference data | Cost, build time, icon | As tiles on the board, with details on hover. **No pages of their own** in Version 1 _(Claude's call)_ |
+| Object | What it is | What it holds | Where people see it | Phase |
+|---|---|---|---|---|
+| **Game** | One 1v1 match | Map, date, result, the two players, the aoe4world summary, maybe the replay file | **Game page** (the board) | Now |
+| **Player** | An AoE4 player | Name, civilization in each game, recent games | Pick a game (search), the Game page header | Now |
+| **Account** | The person using the app | Username, the Steam ID or name of their Player | Account page | Now |
+| Civilization, unit, building, upgrade, landmark | The game's own reference data | Cost, build time, icon | As tiles on the board, with details on hover. **No pages of their own** _(Claude's call)_ | Now |
+| **Dashboard** | A set of charts that opens on any game | Name, author, description, charts, "based on" credit | Game page, Dashboard tab; Gallery; My dashboards | **Later** |
+| **Chart** | One stat drawn over game time | One stat from the stats menu | Inside a dashboard | **Later** |
 
 ```mermaid
 flowchart LR
   Account -- "is linked to" --> Player
   Player -- "plays in" --> Game
-  Dashboard -- "opens on any" --> Game
-  Dashboard -- "holds" --> Chart
   Game -- "shows on the board" --> Ref["Units, buildings, upgrades, landmarks"]
+  Dashboard["Dashboard (Later)"] -. "opens on any" .-> Game
+  Dashboard -. "holds" .-> Chart["Chart (Later)"]
 ```
 
 ### Page types
 
-| Page type | What it's for | Pages here | Tasks it serves |
-|---|---|---|---|
-| **Hub** | Start here, then go straight to a top task | Home | T1, T8, T10, T11 |
-| **Object page** | Everything about one thing | **Game page**, with three tabs: Board, Dashboard, Map | T1–T7, T9, T13 |
-| **List page** | Many things of one kind, to pick from | Gallery, My dashboards | T11, T12 |
-| **Search** | Find one thing by name | Pick a game (dialog): search a player, then their games | T8 |
-| **Task page or mode** | Do one job, then go back | Dashboard tab in edit mode (new, copy, change); dialogs: Sign up, Share, Publish, Add replay | T6, T9, T10, T12, T14 |
+| Page type | What it's for | Pages now | Pages later | Tasks it serves now |
+|---|---|---|---|---|
+| **Hub** | Start here, then go straight to a top task | Home | | T1, T8 |
+| **Object page** | Everything about one thing | **Game page** (the board); Account | Game page tabs: Dashboard, Map | T1–T4, T9 |
+| **List page** | Many things of one kind, to pick from | | Gallery, My dashboards | |
+| **Search** | Find one thing by name | Pick a game (dialog): search a player, then their games | | T8 |
+| **Task page or dialog** | Do one job, then go back | Dialogs: Sign up, Share, Add replay | Dashboard edit mode; Publish dialog | T6, T9, T14 |
 
 ### Sitemap (tree)
 
-**Pages** (page type in brackets)
+**Now** (page type in brackets)
 
 ```
 - Home                                   /                               [Hub]
   - My last game (card)                  → Game page
   - Open a game (button)                 → Pick a game dialog
-  - Gallery highlights                   → Game page, Dashboard tab
-  - New dashboard (button)               → Game page on my last game, Dashboard tab in edit mode
-- Game page (one game)                   /games/[game]                   [Object]
-  - Header: map, mode, result, players and civilizations
-  - Timeline: play / pause (Space), speed, drag to a moment (shared by all tabs)
-  - Board tab (1v1; opens first for 1v1)  /games/[game]
-    - Advantage strip: age and relics · upgrades · buildings · units (economy | military)
-    - Each player: resources, age, assets
-      - Landmarks · Economy · Technologies · Religion · Army · Navy (fold / open)
-    - Section bar (right side): jump to a section
-  - Dashboard tab (opens first for team games)  /games/[game]/d/[dashboard]
-    - View mode: charts + time cursor
-      - Share · Open on my game · Open on another game · Make a copy
-    - Edit mode (own dashboards only)                                     [Task]
-      - Stats menu (see below) · add, move and resize charts · name, save, publish
-  - Map tab (Next)                       /games/[game]/map
-    - Buildings placed over time, from the replay
-- Gallery                                /gallery                        [List]
-  - Trending · New · Top (tabs)
-  - Dashboard cards                      → Game page, Dashboard tab, on my last game
-- My dashboards                          /me                             [List]
-  - Dashboards I saved or copied
-  - Account: username, Steam ID or Steam name
+- Game page (one 1v1 game: the board)    /games/[game]                   [Object]
+  - Header: map, result, players and civilizations
+  - Timeline: play / pause (Space), speed, drag to a moment
+  - Advantage strip: age and relics · upgrades · buildings · units (economy | military)
+  - Each player: resources, age, assets
+    - Landmarks · Economy · Technologies · Religion · Army · Navy (fold / open)
+  - Section bar (right side): jump to a section
+  - Share (button) · Add the replay (note, when production is missing)
+- Account                                /me                             [Object]
+  - Username, Steam ID or Steam name
 ```
 
-**Dialogs (open on top of a page)**
+**Dialogs now (open on top of a page)**
 
 ```
 - Sign up          username + Steam ID or Steam name (Flow 0)            [Task]
 - Share            copy link                                             [Task]
-- Publish          description, check on another game, publish to gallery [Task]
 - Add replay       where the file is, drop zone, same-game check (Flow 8) [Task]
 - Pick a game      my last game, my recent games,                        [Search]
                    search a player → their recent games
 ```
 
-**The same tree as a picture**
+**Later** (not being developed now)
+
+```
+- Home
+  - Gallery highlights · New dashboard (button)
+- Game page
+  - Board becomes one tab; the timeline is shared by all tabs
+  - Dashboard tab                        /games/[game]/d/[dashboard]
+    - View mode: charts + time cursor · Open on my game · Open on another game · Make a copy
+    - Edit mode (own dashboards only)                                     [Task]
+      - Stats menu (see below) · add, move and resize charts · name, save, publish
+  - Map tab                              /games/[game]/map
+    - Buildings placed over time, from the replay
+- Gallery                                /gallery                        [List]
+  - Trending · New · Top (tabs) · dashboard cards
+- My dashboards                          /me (next to the account)       [List]
+- Publish (dialog)                       description, check on another game, publish
+```
+
+**The same tree as a picture** (dotted boxes are Later)
 
 ```mermaid
 flowchart TD
-  Home["Home (hub)"] --> Game["Game page (object)"]
-  Home --> Gallery["Gallery (list)"]
-  Home --> Me["My dashboards (list)"]
+  Home["Home (hub)"] --> Game["Game page: the board (object)"]
+  Home --> Acc["Account (object)"]
   Home -.-> Pick["Pick a game (search dialog)"]
   Pick --> Game
-  Gallery --> Game
-  Me --> Game
-  Game --> Board["Board tab (1v1)"]
-  Game --> Dash["Dashboard tab"]
-  Game --> Map["Map tab (Next)"]
-  Dash --> Edit["Edit mode (task)"]
-  Board -.-> Replay["Add replay (task dialog)"]
-  Map -.-> Replay
-  Dash -.-> Share["Share (task dialog)"]
-  Board -.-> Share
-  Edit -.-> Publish["Publish (task dialog)"]
+  Game -.-> Replay["Add replay (task dialog)"]
+  Game -.-> Share["Share (task dialog)"]
+  Game --> Dash["Dashboard tab (Later)"]
+  Game --> Map["Map tab (Later)"]
+  Home --> Gallery["Gallery (Later)"]
+  Home --> Me["My dashboards (Later)"]
+  Dash --> Edit["Edit mode (Later)"]
+  classDef later stroke-dasharray: 5 5,opacity:0.6
+  class Dash,Map,Gallery,Me,Edit later
 ```
 
 Solid lines are pages; dotted lines open a dialog. Sign up (Flow 0) can open from anywhere an account is needed, so it isn't drawn.
 
-**Stats menu (the data a chart can show, grouped the way the in-game stats screen groups it)**
+**Stats menu, Later (the data a dashboard chart can show, grouped the way the in-game stats screen groups it)**
 
 ```
 - Score
@@ -208,26 +212,28 @@ Solid lines are pages; dotted lines open a dialog. Sign up (Flow 0) can open fro
 
 ### Rationale
 
-- **Only three pages in the main navigation: Home, Gallery, My dashboards.** Everything else happens on one page, the **Game page**, because every flow in [#16](16-User-flows-and-task-flows) ends there. _(Updated 2026-10-25: it was the dashboard page.)_
-- **One object page per game, with tabs.** The board, the dashboard and the map are three ways of looking at the same game, so they share one address, one header and one timeline. Switching tabs keeps the moment _(Claude's call)_.
-- **The board opens first for a 1v1, the Dashboard tab for a team game**, because the board compares exactly two players.
-- **The Game page address holds the game, and the dashboard when there is one** (`/games/[game]/d/[dashboard]`), so a shared link always opens the same view (idea 23). The exact address format is decided in the build.
+- **Now there are only three pages: Home, the Game page (the board) and Account.** Every flow being built now ends on the Game page ([#16](16-User-flows-and-task-flows)). Gallery and My dashboards join the main navigation in the later phase.
+- **The Game page is the board that's already built** (decided by iman244, 2026-10-25). It moves from `/sandbox/[game]` to `/games/[game]`, so a shared link always opens the same game (idea 23). The exact address format is decided in the build.
+- **Games are 1v1 for now**, because the board compares exactly two players. Team games wait for the Dashboard tab, Later.
+- **Later: one object page per game, with tabs.** When dashboards and the map come, they become tabs of the same Game page, sharing its header and timeline, with the dashboard in the address (`/games/[game]/d/[dashboard]`) _(Claude's call)_.
 - **Units, buildings and upgrades get no pages of their own.** People look at them inside a game, and the hover details on the board already answer "what is this?". Pages for them would compete with aoe4world, which already has them _(Claude's call)_.
-- **View and edit are two modes of the same page**, not two pages. You can only edit your own dashboards; others' show "Make a copy" (idea 27).
-- **Finding any player's game lives in the Pick a game dialog** (search a player → their recent games), so it is reachable from Home and from any dashboard without adding a page.
-- **Dialogs instead of pages** for sign-up, share, publish and picking a game. They are short steps inside a flow, and opening them shouldn't lose your place.
-- **The stats menu follows the in-game stats screen's groups** (Score, Economy, Military, Technology), which every player already knows. Calculated stats sit next to raw ones in the same group (idea 14), marked "calculated".
-- **"Not in the data" is a visible group**, so players looking for map control get an answer instead of searching (Flow 1 error path).
+- **Later: view and edit are two modes of the same page**, not two pages. You can only edit your own dashboards; others' show "Make a copy" (idea 27).
+- **Finding any player's game lives in the Pick a game dialog** (search a player → their recent games), so it is reachable from Home and from the Game page without adding a page.
+- **Dialogs instead of pages** for sign-up, share, adding the replay and picking a game (and publishing, later). They are short steps inside a flow, and opening them shouldn't lose your place.
+- **Later: the stats menu follows the in-game stats screen's groups** (Score, Economy, Military, Technology), which every player already knows. Calculated stats sit next to raw ones in the same group (idea 14), marked "calculated".
+- **Later: "Not in the data" is a visible group**, so players looking for map control get an answer instead of searching (Flow 1 error path).
 
 ### What changed on 2026-10-25
 
 | Before (2026-10-23) | Now | Why |
 |---|---|---|
-| Dashboard page at `/d/[dashboard]/[game]` | Game page at `/games/[game]`, with the dashboard as a tab at `/games/[game]/d/[dashboard]` | The board and the map are also views of a game, so the game is the object and the views are tabs |
-| No board | Board tab, first for 1v1 games | The 1v1 board was built (now at `/sandbox/[game]`; it moves to `/games/[game]` in the build) |
-| No map | Map tab (Next) | Flow 9; the 2D map exists as a test on the `feat/replay-2d` branch |
-| "New dashboard" opened the dashboard page in edit mode | Opens the Game page on my last game, Dashboard tab in edit mode | Same as before, under the new page name. The test page at `/dashboards/new` on the `worktree-dashboard-wireframes` branch folds into this |
-| Four dialogs | Five: **Add replay** added | Flow 8 |
+| Dashboard page at `/d/[dashboard]/[game]` | Game page at `/games/[game]`; later the dashboard becomes a tab at `/games/[game]/d/[dashboard]` | The game is the object; the board now, and the dashboard and map later, are views of it |
+| Dashboard page, Gallery, My dashboards, Publish in Version 1 | **Later**, not being developed now | iman244, 2026-10-25: nobody can create dashboards for now |
+| No board | The Game page **is** the board | The 1v1 board was built (now at `/sandbox/[game]`; it moves to `/games/[game]` in the build) |
+| No map | Map tab, **Later** | Flow 9; the 2D map exists as a test on the `feat/replay-2d` branch |
+| "New dashboard" on Home | **Later**. The test page at `/dashboards/new` on the `worktree-dashboard-wireframes` branch waits for that phase | No dashboards for now |
+| My dashboards page at `/me` holding the account | **Account** page at `/me`, account only; the dashboards list joins it later | The account is still needed for "My last game" |
+| Dialogs: Sign up, Share, Publish, Pick a game | Now: Sign up, Share, **Add replay**, Pick a game. Publish is Later | Flow 8; no dashboards to publish |
 | No objects or page types | Objects and page types tables | To check that every task has a page and every page has a task |
 
 ## Feeds into

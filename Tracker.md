@@ -29,11 +29,11 @@ Update this table whenever an output changes status. Status values: `Not started
 |---|---|---|---|---|---|
 | 14 | [Brainstorm ideas](14-Brainstorm-ideas) | Done | iman244 | | 39 ideas in 7 clusters; reviewed 2026-10-23 |
 | 15 | [Crazy 8s sketches](15-Crazy-8s-sketches) | Skipped (sketching happens in #21 and #22) | | | |
-| 16 | [User flows and task flows](16-User-flows-and-task-flows) | In review | iman244 | | 14 tasks and 10 flows (0–9); Flows 7–9 for the board added 2026-10-25 |
-| 17 | [Information architecture / sitemap](17-Information-architecture-sitemap) | In review | iman244 | | Objects, page types; 4 pages (Game page with Board, Dashboard, Map tabs), 5 dialogs, stats menu; updated 2026-10-25 |
+| 16 | [User flows and task flows](16-User-flows-and-task-flows) | In review | iman244 | | 14 tasks and 10 flows; Now: Flows 0, 6, 7, 8 (the board); Later: Flows 1–5 (dashboards), 9 (map) |
+| 17 | [Information architecture / sitemap](17-Information-architecture-sitemap) | In review | iman244 | | Objects, page types; Now: Home, Game page (the board), Account, 4 dialogs; Later: dashboards, gallery, map |
 | 18 | [Card sorting results](18-Card-sorting-results) | Not started | | | Do with survey volunteers |
 | 19 | [Tree testing results](19-Tree-testing-results) | Not started | | | Do with survey volunteers, after #18 |
-| 20 | [Prioritized concepts](20-Prioritized-concepts) | Done | iman244 | | 13 ideas in Version 1 (search a player added 2026-10-23) |
+| 20 | [Prioritized concepts](20-Prioritized-concepts) | Done | iman244 | | Scope changed 2026-10-25: the board, my last game, search a player and links now; dashboard ideas moved later |
 
 ## 4. Prototype
 

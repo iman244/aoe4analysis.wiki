@@ -30,7 +30,9 @@ NN/g template: **Partial**
 
 > **Reviewed by iman244 on 2026-10-23.** Built from the proto-personas ([#9](09-Personas)), the Squad Reviewer journey ([#11](11-Customer-journey-map)) and the Version 1 ideas in [#20](20-Prioritized-concepts). Idea numbers in brackets, like (#23), refer to [#14](14-Brainstorm-ideas). Choices marked _(Claude's call)_ are open to change.
 
-> **Updated on 2026-10-25 (Claude's draft, waiting for iman244's review).** Added the **task list** below and **Flows 7–9** for the 1v1 board, which was built after this page was first reviewed (the sandbox board at `/sandbox/[game]`). Flows 0–6 are unchanged. The board wasn't scored in [#20](20-Prioritized-concepts); it should be added there.
+> **Updated on 2026-10-25.** Added the **task list** below and **Flows 7–9** for the 1v1 board, which was built after this page was first reviewed (the sandbox board at `/sandbox/[game]`).
+>
+> **Scope decided by iman244 on 2026-10-25:** for now nobody can create dashboards, and the Game page is the board that's already built. **Flows 1–5 (dashboards) and Flow 9 (map) move to a later phase** and aren't being developed now. They are kept below, marked **(Later)**. **Now** means Flows 0, 6, 7 and 8.
 
 ### Tasks
 
@@ -38,27 +40,27 @@ What people come to the app to do, in their own words. Each task belongs to a pe
 
 | # | Task | Persona | How often | About | Flow | When |
 |---|---|---|---|---|---|---|
-| T1 | **Look at the game I just played** | Squad Reviewer, 1v1 Climber | After most games | Game | 1, 7 | Version 1 |
-| T2 | **See what each of us had at one moment**: buildings, units, upgrades, landmarks | 1v1 Climber | Every review | Game (board) | 7 | Built |
+| T1 | **Look at the game I just played** | 1v1 Climber (Squad Reviewer later) | After most games | Game | 7 | Now |
+| T2 | **See what each of us had at one moment**: buildings, units, upgrades, landmarks | 1v1 Climber | Every review | Game (board) | 7 | Now (built) |
 | T3 | **Find where I fell behind**: age, upgrades, buildings, units, resources left in the bank | 1v1 Climber | Every review | Game (board) | 7 | Built |
-| T4 | Check whether my buildings kept producing or sat idle | 1v1 Climber | Often | Game (board) | 7, 8 | Built (needs the replay) |
-| T5 | Answer one question with a chart over time, such as army DPS | Squad Reviewer | Every review | Dashboard on a game | 1 | Version 1 |
-| T6 | **Show my squad the same view** | Squad Reviewer | Every review | Link | 1, 2 | Version 1 |
-| T7 | Open a link someone shared | Lens Borrower | Often | Game | 2 | Version 1 |
-| T8 | Open any player's game: a friend's, a pro's, the opponent's | Analyst Creator, anyone | Weekly | Player, then Game | 6 | Version 1 |
-| T9 | Add the replay file so production shows | 1v1 Climber | When the app can't get it | Game | 8 | Next |
-| T10 | Build a dashboard and publish it | Analyst Creator | Now and then | Dashboard | 3 | Version 1 |
-| T11 | Find a good dashboard and use it on my game | Lens Borrower | Now and then | Dashboard | 4 | Version 1 |
-| T12 | Copy someone's dashboard and change it | Lens Borrower becoming a builder | Rarely | Dashboard | 5 | Version 1 |
-| T13 | See where things were built on the map | 1v1 Climber, Analyst Creator | Sometimes | Game (map) | 9 | Next |
-| T14 | Sign up | Anyone | Once | Account | 0 | Version 1 |
+| T4 | Check whether my buildings kept producing or sat idle | 1v1 Climber | Often | Game (board) | 7, 8 | Now (built; needs the replay) |
+| T5 | Answer one question with a chart over time, such as army DPS | Squad Reviewer | Every review | Dashboard on a game | 1 | Later |
+| T6 | **Show someone the same game**: a link to the board | 1v1 Climber, Squad Reviewer | Often | Link | 7 | Now (dashboard links later, Flows 1–2) |
+| T7 | Open a link someone shared | Lens Borrower | Often | Game | 7 | Now (shared dashboards later, Flow 2) |
+| T8 | Open any player's game: a friend's, a pro's, the opponent's | Analyst Creator, anyone | Weekly | Player, then Game | 6 | Now |
+| T9 | Add the replay file so production shows | 1v1 Climber | When the app can't get it | Game | 8 | Now _(Claude's call: the board needs the replay for production)_ |
+| T10 | Build a dashboard and publish it | Analyst Creator | Now and then | Dashboard | 3 | Later |
+| T11 | Find a good dashboard and use it on my game | Lens Borrower | Now and then | Dashboard | 4 | Later |
+| T12 | Copy someone's dashboard and change it | Lens Borrower becoming a builder | Rarely | Dashboard | 5 | Later |
+| T13 | See where things were built on the map | 1v1 Climber, Analyst Creator | Sometimes | Game (map) | 9 | Later |
+| T14 | Sign up | Anyone | Once | Account | 0 | Now |
 
-**Built** = already in the app. **Version 1** and **Next** as decided in [#20](20-Prioritized-concepts).
+**Now (built)** = already in the app. **Now** = being developed in this phase. **Later** = a later phase, not being developed now (iman244, 2026-10-25).
 
 ### Flow 0: Sign up (used inside other flows)
 
 - **Persona:** Any.
-- **Entry point:** The first time someone does something that needs an account: opening "my last game", saving, sharing a changed dashboard or publishing.
+- **Entry point:** The first time someone does something that needs an account: opening "my last game" (later also saving, sharing a changed dashboard or publishing).
 - **Steps:**
   1. They pick a **username** (any name they like).
   2. They fill in a **Steam ID or Steam name**. This is the AoE4 player whose games "my last game" shows.
@@ -75,7 +77,7 @@ flowchart LR
   C --> D["Done"]
 ```
 
-### Flow 1: Review my last game with the squad
+### Flow 1: Review my last game with the squad (Later)
 
 - **Persona:** The Squad Reviewer.
 - **Entry point:** The game just ended; they open the app's home page.
@@ -115,7 +117,7 @@ flowchart LR
   M --> N["Squad opens the same view"]
 ```
 
-### Flow 2: Open a link someone shared
+### Flow 2: Open a link someone shared (Later)
 
 - **Persona:** The Lens Borrower (and the rest of the squad in Flow 1).
 - **Entry point:** A link in Discord, Reddit or Twitch.
@@ -142,7 +144,7 @@ flowchart LR
   E -- "Change it" --> H["Flow 5: make a copy"]
 ```
 
-### Flow 3: Build a dashboard and publish it to the gallery
+### Flow 3: Build a dashboard and publish it to the gallery (Later)
 
 - **Persona:** The Analyst Creator (anyone can do this).
 - **Entry point:** "New dashboard" on the home page or in the gallery.
@@ -172,7 +174,7 @@ flowchart LR
   I --> J["In the gallery"]
 ```
 
-### Flow 4: Find a dashboard in the gallery and use it on my game
+### Flow 4: Find a dashboard in the gallery and use it on my game (Later)
 
 - **Persona:** The Lens Borrower.
 - **Entry point:** "Gallery" from the home page.
@@ -198,7 +200,7 @@ flowchart LR
   G -- "Share" --> J["Share link"]
 ```
 
-### Flow 5: Copy someone's dashboard and change it
+### Flow 5: Copy someone's dashboard and change it (Later)
 
 - **Persona:** Any; usually a Lens Borrower becoming a builder.
 - **Entry point:** "Make a copy" on a dashboard someone else made (#27).
@@ -221,14 +223,14 @@ flowchart LR
 ### Flow 6: Open another player's game
 
 - **Persona:** The Analyst Creator (also anyone curious about a friend's or a pro's game).
-- **Entry point:** "Open a game" on Home, "Open on another game" on the dashboard page, or "New dashboard".
+- **Entry point:** "Open a game" on Home or on the Game page (later also "Open on another game" on a dashboard).
 - **Steps:**
   1. The **Pick a game** dialog opens, showing my last game and my recent games.
   2. They type a player's name in **Search a player**. Names are suggested as they type (#40).
   3. They pick the player and see that player's recent games (map, mode, result, date).
-  4. They pick a game. It opens in the current dashboard, or in the starter dashboard if they came from Home.
+  4. They pick a 1v1 game. It opens on the Game page (the board). Team games are shown but can't be opened yet _(Claude's call)_.
 - **Decision points:** Which player? Which game?
-- **Success end state:** Another player's game, seen through the dashboard they chose.
+- **Success end state:** Another player's game, on the board.
 - **Error paths:**
   - No player matches: say so and keep the search open.
   - The player's match history is private, or a game's summary can't be loaded: say so, and let them pick another game.
@@ -262,13 +264,13 @@ flowchart LR
 - **Decision points:** Watch it play, or jump to a moment? Which section answers their question?
 - **Success end state:** They can say what the opponent had that they didn't, and when.
 - **Error paths:**
-  - **It's a team game:** the board compares two players, so the game opens on the Dashboard tab instead, with a note that the board is for 1v1 _(Claude's call; picking two players out of a team game is a later idea)_.
+  - **It's a team game:** the board compares two players, so it says the board is for 1v1 games and offers to pick another game. Team games come later, with dashboards _(Claude's call)_.
   - **No replay file:** the board works from the aoe4world summary alone, but production queues don't show. A note says "Add the replay to see production" (Flow 8).
 
 ```mermaid
 flowchart LR
   A["My last game / shared link / Pick a game"] --> B{"1v1?"}
-  B -- "No" --> C["Dashboard tab, with a note"]
+  B -- "No" --> C["Board is for 1v1: pick another game"]
   B -- "Yes" --> D["Board at 0:00, paused"]
   D --> E{"Replay found?"}
   E -- "No" --> F["Board without production, note"]
@@ -308,7 +310,7 @@ flowchart LR
   D -- "No" --> F["Say which game, offer to open it"]
 ```
 
-### Flow 9: See the game on the map (Next)
+### Flow 9: See the game on the map (Later)
 
 - **Persona:** The 1v1 Climber, the Analyst Creator.
 - **Entry point:** The **Map** tab on the game page.
@@ -321,22 +323,28 @@ flowchart LR
 
 ### Screens these flows need (input for [#17 Sitemap](17-Information-architecture-sitemap))
 
-The board, the dashboard and the map are now **tabs of one Game page** ([#17](17-Information-architecture-sitemap#page-types)).
+**Now**
 
 | Screen | Used in flows | What it holds |
 |---|---|---|
-| **Home** | 1, 3, 4, 6, 7 | My last game, "Open a game", gallery highlights, "New dashboard" |
+| **Home** | 6, 7 | My last game, "Open a game" |
+| **Game page** (the board) | 7, 8 | Advantage strip, both players' landmarks, economy, technologies, religion, army and navy at one moment, timeline, section bar, Share |
+| **Account** | 0 | Username, Steam ID or Steam name |
 | **Sign-up dialog** | 0 | Username, Steam ID or Steam name |
-| **Game page: Board tab** | 7, 8 | Advantage strip, both players' landmarks, economy, technologies, religion, army and navy at one moment, timeline, section bar |
-| **Game page: Dashboard tab** (view mode) | 1, 2, 4, 6 | Game header, charts, time cursor, Share, Open on my game, Open on another game, Make a copy |
+| **Pick a game** (dialog) | 6 | My last game, my recent games, **search a player** and their recent games (#40) |
+| **Add replay** (dialog) | 8 | Where the file is, a drop zone, the same-game check |
+| **Share dialog** | 7 | Copy link |
+
+**Later** (not being developed now)
+
+| Screen | Used in flows | What it holds |
+|---|---|---|
+| **Game page: Dashboard tab** (view mode) | 1, 2, 4 | Charts, time cursor, Open on my game, Open on another game, Make a copy |
 | **Game page: Dashboard tab** (edit mode) | 1, 3, 5 | Same, plus the data menu, adding and arranging charts, name and save |
 | **Game page: Map tab** | 9 | Building placements over time, from the replay |
-| **Add replay** (dialog) | 8 | Where the file is, a drop zone, the same-game check |
-| **Share dialog** | 1, 2, 3 | Copy link |
 | **Publish dialog** | 3, 5 | Description, check on another game, publish |
 | **Gallery** | 2, 4 | Tabs, dashboard cards |
-| **Pick a game** (dialog) | 2, 4, 6 | My last game, my recent games, **search a player** and their recent games (#40) |
-| **My dashboards** | 3, 5 | The dashboards I saved or copied _(Claude's call)_ |
+| **My dashboards** | 3, 5 | The dashboards I saved or copied |
 
 ## Feeds into
 

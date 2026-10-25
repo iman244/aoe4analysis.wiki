@@ -1,4 +1,4 @@
-**Step:** [3. Ideate](Step-3-Ideate) · **Status:** `Done` · **Owner:** iman244 · **Last updated:** 2026-10-23
+**Step:** [3. Ideate](Step-3-Ideate) · **Status:** `Done` (scope changed 2026-10-25) · **Owner:** iman244 · **Last updated:** 2026-10-25
 
 > **Goal:** Choose which ideas to build now by impact, effort and constraints.
 
@@ -107,6 +107,13 @@ Ideas are from [#14](14-Brainstorm-ideas), with the same numbers.
 | 36. Compare with my last game | — | — | — | — | Parked (out of scope: needs many games) |
 
 ### Decision
+
+> **Scope changed by iman244 on 2026-10-25:** for now nobody can create dashboards, and the Game page is the 1v1 board that's already built.
+>
+> - **Being developed now:** the 1v1 board, plus 1. "My last game" on the home page, 40. Search a player and 23. One link, full view (a link opens the same game on the board).
+> - **Moved to a later phase, not being developed now:** 6. Data menu in game words, 9. One-line explanations, 10. Drop to chart, 11. Starter dashboard, 14. Calculated measures in the same menu, 15. Ready-made calculated measures, 18. Question templates, 21. Shared time cursor (the board has its own timeline), 27. View first, copy to edit, 29. Gallery.
+>
+> The board itself wasn't one of the ideas scored above. The list below is the decision from 2026-10-23, kept for the later phase.
 
 **Version 1 (13 ideas):** 1. "My last game" on the home page, 6. Data menu in game words, 11. Starter dashboard, 23. One link, full view, 10. Drop to chart, 14. Calculated measures in the same menu, 15. Ready-made calculated measures, 18. Question templates, 21. Shared time cursor, 27. View first, copy to edit, 9. One-line explanations, 29. Gallery, 40. Search a player.
 

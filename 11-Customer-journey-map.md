@@ -75,6 +75,8 @@ NN/g template: **Yes**
 
 **With the app (future state, a hypothesis to design and test)**
 
+> **Later phase.** This future state is built on dashboards, which aren't being developed now (iman244, 2026-10-25). For now, a 1v1 game can be reviewed on the board ([Journey 2](#journey-2-the-1v1-climber-after-a-ranked-loss)).
+
 | Stage | Actions | Thoughts | Emotions | Pain points to avoid | What the app must do |
 |---|---|---|---|---|---|
 | 1. Game ends | Opens the app (or a link a friend posted) | "Let's check it properly." | Curious | Searching for the game | Offer "my last game" right away; accept a pasted aoe4world link |
