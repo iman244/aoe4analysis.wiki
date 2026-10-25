@@ -1,4 +1,4 @@
-**Step:** [3. Ideate](Step-3-Ideate) · **Status:** `Done` (from assumptions; check against #3 and #4) · **Owner:** iman244 · **Last updated:** 2026-10-23
+**Step:** [3. Ideate](Step-3-Ideate) · **Status:** `In review` (tasks and Flows 7–9 added 2026-10-25; check against #3 and #4) · **Owner:** iman244 · **Last updated:** 2026-10-25
 
 > **Goal:** Define the steps a user takes to finish key tasks.
 
@@ -29,6 +29,31 @@ NN/g template: **Partial**
 ## Content
 
 > **Reviewed by iman244 on 2026-10-23.** Built from the proto-personas ([#9](09-Personas)), the Squad Reviewer journey ([#11](11-Customer-journey-map)) and the Version 1 ideas in [#20](20-Prioritized-concepts). Idea numbers in brackets, like (#23), refer to [#14](14-Brainstorm-ideas). Choices marked _(Claude's call)_ are open to change.
+
+> **Updated on 2026-10-25 (Claude's draft, waiting for iman244's review).** Added the **task list** below and **Flows 7–9** for the 1v1 board, which was built after this page was first reviewed (the sandbox board at `/sandbox/[game]`). Flows 0–6 are unchanged. The board wasn't scored in [#20](20-Prioritized-concepts); it should be added there.
+
+### Tasks
+
+What people come to the app to do, in their own words. Each task belongs to a persona ([#9](09-Personas)), is about one thing in the app (an _object_, see [#17](17-Information-architecture-sitemap#objects)), and is done through one of the flows below. **Top tasks are in bold**: Home and the navigation must make these the quickest. _(The list and the top tasks are Claude's call, from [#1](01-Stakeholder-interview-notes), [#9](09-Personas), [#11](11-Customer-journey-map) and what's built.)_
+
+| # | Task | Persona | How often | About | Flow | When |
+|---|---|---|---|---|---|---|
+| T1 | **Look at the game I just played** | Squad Reviewer, 1v1 Climber | After most games | Game | 1, 7 | Version 1 |
+| T2 | **See what each of us had at one moment**: buildings, units, upgrades, landmarks | 1v1 Climber | Every review | Game (board) | 7 | Built |
+| T3 | **Find where I fell behind**: age, upgrades, buildings, units, resources left in the bank | 1v1 Climber | Every review | Game (board) | 7 | Built |
+| T4 | Check whether my buildings kept producing or sat idle | 1v1 Climber | Often | Game (board) | 7, 8 | Built (needs the replay) |
+| T5 | Answer one question with a chart over time, such as army DPS | Squad Reviewer | Every review | Dashboard on a game | 1 | Version 1 |
+| T6 | **Show my squad the same view** | Squad Reviewer | Every review | Link | 1, 2 | Version 1 |
+| T7 | Open a link someone shared | Lens Borrower | Often | Game | 2 | Version 1 |
+| T8 | Open any player's game: a friend's, a pro's, the opponent's | Analyst Creator, anyone | Weekly | Player, then Game | 6 | Version 1 |
+| T9 | Add the replay file so production shows | 1v1 Climber | When the app can't get it | Game | 8 | Next |
+| T10 | Build a dashboard and publish it | Analyst Creator | Now and then | Dashboard | 3 | Version 1 |
+| T11 | Find a good dashboard and use it on my game | Lens Borrower | Now and then | Dashboard | 4 | Version 1 |
+| T12 | Copy someone's dashboard and change it | Lens Borrower becoming a builder | Rarely | Dashboard | 5 | Version 1 |
+| T13 | See where things were built on the map | 1v1 Climber, Analyst Creator | Sometimes | Game (map) | 9 | Next |
+| T14 | Sign up | Anyone | Once | Account | 0 | Version 1 |
+
+**Built** = already in the app. **Version 1** and **Next** as decided in [#20](20-Prioritized-concepts).
 
 ### Flow 0: Sign up (used inside other flows)
 
@@ -220,14 +245,93 @@ flowchart LR
   F --> G
 ```
 
+### Flow 7: Review a 1v1 game on the board
+
+- **Persona:** The 1v1 Climber ([#9](09-Personas)).
+- **Entry point:** "My last game" on Home when it was a 1v1, a link someone shared, or a game picked in Pick a game (Flow 6).
+- **Steps:**
+  1. The **board** opens: both players side by side, the time at **0:00**, paused, speed **5×**.
+  2. They press **Space** (or Play) to watch the game build up, or drag the **timeline** to a moment they remember, such as a lost fight.
+  3. They read the **Advantage strip** at the top: who's ahead in age and relics, upgrades, buildings and units, split into economy and military.
+  4. They jump to a section with the **section bar** on the right (Landmarks, Economy, Technologies, Religion, Army, Navy), or fold the sections they don't need. A folded section shows a one-line summary; clicking it opens the section.
+  5. They **hover** for details:
+     - a building card's bar: what was spent there, against the opponent's same building;
+     - the resources: gathered and banked over the game, for both players;
+     - the assets number: how it splits into buildings, units and upgrades, and how much sits unspent in the bank.
+  6. They find the moment it went wrong and talk it over, or share the link (as in Flow 1, step 6).
+- **Decision points:** Watch it play, or jump to a moment? Which section answers their question?
+- **Success end state:** They can say what the opponent had that they didn't, and when.
+- **Error paths:**
+  - **It's a team game:** the board compares two players, so the game opens on the Dashboard tab instead, with a note that the board is for 1v1 _(Claude's call; picking two players out of a team game is a later idea)_.
+  - **No replay file:** the board works from the aoe4world summary alone, but production queues don't show. A note says "Add the replay to see production" (Flow 8).
+
+```mermaid
+flowchart LR
+  A["My last game / shared link / Pick a game"] --> B{"1v1?"}
+  B -- "No" --> C["Dashboard tab, with a note"]
+  B -- "Yes" --> D["Board at 0:00, paused"]
+  D --> E{"Replay found?"}
+  E -- "No" --> F["Board without production, note"]
+  F -.-> G["Flow 8"]
+  E -- "Yes" --> H["Play, or drag to a moment"]
+  F --> H
+  H --> I["Advantage strip: who's ahead"]
+  I --> J["Section bar, fold or open"]
+  J --> K["Hover for details"]
+  K --> H
+  K --> L["Share link"]
+```
+
+### Flow 8: Add the replay file
+
+- **Persona:** The 1v1 Climber.
+- **Entry point:** The "Add the replay" note on the board (or on the Map tab).
+- **Steps:**
+  1. The app first tries to get the replay by itself, while the game servers still keep it _(to check: how long replays are kept, and whether aoe4world allows this, see [#2](02-Business-goals-and-constraints))_.
+  2. If it can't, the **Add replay** dialog shows where the file is on their PC, in the game's `playback` folder under `Documents\My Games\Age of Empires IV` _(to check)_.
+  3. They drop the file in. The app checks it's the same game by matching the players.
+  4. The board reloads with production queues on the building icons.
+- **Decision points:** Find the file now, or carry on without production?
+- **Success end state:** Production queues show on the board.
+- **Error paths:**
+  - The file is from another game: say which game it is, and offer to open that one instead.
+  - The file can't be read (for example, after a game update): say so plainly; the board stays as it was.
+- **Left to the build:** whether an added replay is kept, so the next person opening the same game gets production too.
+
+```mermaid
+flowchart LR
+  A["Add the replay note"] --> B{"App can get it?"}
+  B -- "Yes" --> E["Board with production"]
+  B -- "No" --> C["Add replay dialog: where the file is"]
+  C --> D{"Same game?"}
+  D -- "Yes" --> E
+  D -- "No" --> F["Say which game, offer to open it"]
+```
+
+### Flow 9: See the game on the map (Next)
+
+- **Persona:** The 1v1 Climber, the Analyst Creator.
+- **Entry point:** The **Map** tab on the game page.
+- **Steps:**
+  1. The map shows where each player placed buildings over time, drawn from the replay. The terrain isn't drawn (decided by iman244, 2026-10-24).
+  2. It uses the same timeline and Space key as the board. Switching between Board and Map keeps the moment _(Claude's call)_.
+  3. They hover a building to see what it is.
+- **Success end state:** They see where expansions, walls and towers went, and when.
+- **Error paths:** No replay: the tab says the map needs it, and offers Flow 8.
+
 ### Screens these flows need (input for [#17 Sitemap](17-Information-architecture-sitemap))
+
+The board, the dashboard and the map are now **tabs of one Game page** ([#17](17-Information-architecture-sitemap#page-types)).
 
 | Screen | Used in flows | What it holds |
 |---|---|---|
-| **Home** | 1, 3, 4, 6 | My last game, "Open a game", gallery highlights, "New dashboard" |
+| **Home** | 1, 3, 4, 6, 7 | My last game, "Open a game", gallery highlights, "New dashboard" |
 | **Sign-up dialog** | 0 | Username, Steam ID or Steam name |
-| **Dashboard on a game** (view mode) | 1, 2, 4, 6 | Game header, charts, time cursor, Share, Open on my game, Open on another game, Make a copy |
-| **Dashboard on a game** (edit mode) | 1, 3, 5 | Same, plus the data menu, adding and arranging charts, name and save |
+| **Game page: Board tab** | 7, 8 | Advantage strip, both players' landmarks, economy, technologies, religion, army and navy at one moment, timeline, section bar |
+| **Game page: Dashboard tab** (view mode) | 1, 2, 4, 6 | Game header, charts, time cursor, Share, Open on my game, Open on another game, Make a copy |
+| **Game page: Dashboard tab** (edit mode) | 1, 3, 5 | Same, plus the data menu, adding and arranging charts, name and save |
+| **Game page: Map tab** | 9 | Building placements over time, from the replay |
+| **Add replay** (dialog) | 8 | Where the file is, a drop zone, the same-game check |
 | **Share dialog** | 1, 2, 3 | Copy link |
 | **Publish dialog** | 3, 5 | Description, check on another game, publish |
 | **Gallery** | 2, 4 | Tabs, dashboard cards |
@@ -252,8 +356,8 @@ When this output is done, tell the owners of these outputs.
 
 - [ ] All inputs above are done and linked
 - [x] Every section under Content is filled in, with evidence links
-- [x] Reviewed by at least one other team member (iman244, 2026-10-23)
-- [x] Status set to `Done` here and in the [tracker](Tracker)
+- [ ] Reviewed by at least one other team member (iman244 reviewed the first version on 2026-10-23; the 2026-10-25 update is waiting)
+- [ ] Status set to `Done` here and in the [tracker](Tracker)
 - [ ] Owners of the outputs under "Feeds into" are told
 
 ## References

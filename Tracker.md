@@ -17,9 +17,9 @@ Update this table whenever an output changes status. Status values: `Not started
 | # | Output | Status | Owner | Due | Notes |
 |---|---|---|---|---|---|
 | 8 | [Affinity diagram (themes)](08-Affinity-diagram-themes) | Not started | | | |
-| 9 | [Personas](09-Personas) | In progress | iman244 | | Proto-personas (assumptions) until #3 survey answers arrive |
+| 9 | [Personas](09-Personas) | In progress | iman244 | | Proto-personas (assumptions) until #3 survey answers arrive; the 1v1 Climber added 2026-10-25 |
 | 10 | [Empathy maps](10-Empathy-maps) | Not started | | | |
-| 11 | [Customer journey map](11-Customer-journey-map) | In progress | iman244 | | Squad Reviewer draft (assumptions); current and future state |
+| 11 | [Customer journey map](11-Customer-journey-map) | In progress | iman244 | | Squad Reviewer and 1v1 Climber journeys (assumptions); current and future state |
 | 12 | [Problem statement / How Might We](12-Problem-statement-How-Might-We) | Done | iman244 | | Reviewed 2026-10-23; review again after the survey |
 | 13 | [UX success metrics](13-UX-success-metrics) | Done | iman244 | | Target: 100 weekly active people |
 
@@ -29,8 +29,8 @@ Update this table whenever an output changes status. Status values: `Not started
 |---|---|---|---|---|---|
 | 14 | [Brainstorm ideas](14-Brainstorm-ideas) | Done | iman244 | | 39 ideas in 7 clusters; reviewed 2026-10-23 |
 | 15 | [Crazy 8s sketches](15-Crazy-8s-sketches) | Skipped (sketching happens in #21 and #22) | | | |
-| 16 | [User flows and task flows](16-User-flows-and-task-flows) | Done | iman244 | | 6 flows (0–5); reviewed 2026-10-23 |
-| 17 | [Information architecture / sitemap](17-Information-architecture-sitemap) | Done | iman244 | | 4 pages, 4 dialogs, stats menu; reviewed 2026-10-23 |
+| 16 | [User flows and task flows](16-User-flows-and-task-flows) | In review | iman244 | | 14 tasks and 10 flows (0–9); Flows 7–9 for the board added 2026-10-25 |
+| 17 | [Information architecture / sitemap](17-Information-architecture-sitemap) | In review | iman244 | | Objects, page types; 4 pages (Game page with Board, Dashboard, Map tabs), 5 dialogs, stats menu; updated 2026-10-25 |
 | 18 | [Card sorting results](18-Card-sorting-results) | Not started | | | Do with survey volunteers |
 | 19 | [Tree testing results](19-Tree-testing-results) | Not started | | | Do with survey volunteers, after #18 |
 | 20 | [Prioritized concepts](20-Prioritized-concepts) | Done | iman244 | | 13 ideas in Version 1 (search a player added 2026-10-23) |

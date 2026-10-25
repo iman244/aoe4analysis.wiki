@@ -1,4 +1,4 @@
-**Step:** [2. Define](Step-2-Define) · **Status:** `In progress` (proto-personas) · **Owner:** iman244 · **Last updated:** 2026-10-23
+**Step:** [2. Define](Step-2-Define) · **Status:** `In progress` (proto-personas; the 1v1 Climber added 2026-10-25) · **Owner:** iman244 · **Last updated:** 2026-10-25
 
 > **Goal:** Give the team shared, data-based archetypes of target users.
 
@@ -85,6 +85,25 @@ NN/g template: **None**
 - **Quote:** _None yet._
 - **Evidence (links to research):** [#1](01-Stakeholder-interview-notes), [#7](07-Competitive-analysis). Waiting for: [#3 survey](03-User-interview-recordings-and-notes).
 
+### Persona: The 1v1 Climber
+
+_Added 2026-10-25 (Claude's draft, waiting for iman244's review). The 1v1 board was built for this kind of player, so the journeys and flows for the board need a persona to follow._
+
+- **Segment / role:** A player who plays ranked 1v1 and wants to climb. Looks back at a game alone, usually one they lost. **(assumption)**
+- **Goals:**
+  - Compare both sides at the same moment: buildings, units, upgrades and landmarks, and which of them mattered for efficiency. **(heard: what iman244 asked the board to show, 2026-10-25)**
+  - Find the moment they fell behind, and why: a late age-up, missing upgrades, idle production, resources left in the bank. **(assumption)**
+  - Take one thing to fix into the next game. **(assumption)**
+- **Behaviors:**
+  - Plays ranked 1v1 matches, such as the Gorge game in the repo (Rus against Abbasid, 23 minutes). **(seen: the sample games)**
+  - Opens the game on aoe4world, or watches the replay in game. **(assumption)**
+- **Pain points:**
+  - The in-game replay shows one moment at a time and is slow to search through. **(assumption)**
+  - aoe4world lists what each player made, but doesn't put both sides next to each other at one moment. **(assumption; check against [#7](07-Competitive-analysis))**
+- **Context and environment:** At home on a PC, alone, between ranked games. **(assumption)**
+- **Quote:** _None yet._
+- **Evidence (links to research):** iman244's requests for the board (2026-10-25). Waiting for: [#3 survey](03-User-interview-recordings-and-notes).
+
 ### What the survey must confirm
 
 | Assumption | Survey question that checks it |
@@ -94,6 +113,7 @@ NN/g template: **None**
 | Players make or show stats to make a point | Q9, Q10 |
 | Breakdowns by others (creators, friends) are valued | Q11 |
 | The data players reach for first | Q5, Q12 |
+| Ranked 1v1 players review their games alone | None yet: ask in a follow-up chat _(the survey was set before the 1v1 Climber was added)_ |
 
 ## Feeds into
 
